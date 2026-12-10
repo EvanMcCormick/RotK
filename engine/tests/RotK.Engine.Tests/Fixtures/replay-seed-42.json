@@ -1,0 +1,474 @@
+{
+  "seed": 42,
+  "finalStateHash": "6362d16800cb4e3d4c1f745a76a155327bf3010ffeff8a4f646a71dffee9495e",
+  "commands": [
+    {
+      "type": "StartGame",
+      "seed": 42,
+      "players": [
+        {
+          "name": "P0",
+          "isBot": false,
+          "children": 0
+        },
+        {
+          "name": "P1",
+          "isBot": false,
+          "children": 0
+        },
+        {
+          "name": "P2",
+          "isBot": false,
+          "children": 0
+        },
+        {
+          "name": "P3",
+          "isBot": false,
+          "children": 0
+        }
+      ],
+      "playerIndex": 0
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 1
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 0
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 1
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 0
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 1
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 0
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 1
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 0
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 1
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 0
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 1
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "PlayFruitCancel",
+      "fruitId": "F9C",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 0
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 1
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 0
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 1
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 0
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 1
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 0
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 1
+    },
+    {
+      "type": "ChooseEscape",
+      "kind": "Fruit",
+      "cardId": "F9A",
+      "playerIndex": 1
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 0
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 1
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 0
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 1
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 0
+    },
+    {
+      "type": "ChooseEscape",
+      "kind": "ScriptureTrio",
+      "cardId": null,
+      "playerIndex": 0
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 1
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 0
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 1
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 0
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 1
+    },
+    {
+      "type": "ChooseEscape",
+      "kind": "Fruit",
+      "cardId": "F9B",
+      "playerIndex": 1
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 0
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 1
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 0
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 1
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 0
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 1
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 0
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 1
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 0
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 1
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 0
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 1
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 0
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 1
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 0
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 1
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 0
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 1
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 1
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 2
+    },
+    {
+      "type": "ChooseEscape",
+      "kind": "InstantEscapeCard",
+      "cardId": "A095",
+      "playerIndex": 2
+    },
+    {
+      "type": "RollDie",
+      "playerIndex": 3
+    },
+    {
+      "type": "TimeUp",
+      "playerIndex": 0
+    }
+  ]
+}
