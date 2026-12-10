@@ -1,28 +1,26 @@
 # Rewards of the Kingdom
 
-A Godot 4.4.1 game project developed in C#.
+*A Bible-based game for the whole family*, for 2–6 players aged 8 and up.
 
-## Project Description
+Rev. David A. Wagner of Fountain Family Games in Windsor, Ontario created *Rewards of the Kingdom* in the 1980s. Players receive the Gospel on the Gospel Road, walk the Path of Life, and gather stars and crowns. Along the way they face Temptation Sidetracks and Paths of Sin, until the Rapture card ends the game. The original was hand-drawn on drafting film and refined through eight blueprint revisions. This project brings it to PC and mobile with the family's blessing.
 
-*Add your project description here*
+## Repository layout
 
-## Getting Started
+| Folder | Contents |
+|---|---|
+| `engine/` | The rules engine, in plain C# (netstandard2.1), with xUnit tests. Building it copies the DLL and the data into Unity. |
+| `game/` | The Unity 6 (URP) project: presentation, UI and platform builds. |
+| `data/` | The board map and card data as JSON. This is the single source of truth for the game's content. |
+| `tools/` | Python scripts for board and card images. |
+| `docs/` | The design, plans, numbered rules (`docs/rules/RULES.md`) and review material. |
+| `Reference Material/` | Scans and photos of the original board, rules and cards. |
 
-### Prerequisites
-- Godot Engine 4.4.1
-- .NET SDK (for C# support)
+## Running the tests
 
-### Installation
-1. Clone this repository
-2. Open the project in Godot Engine
+```powershell
+dotnet test engine/RotK.sln
+```
 
-## Project Structure
-- `Assets/` - All game assets (images, audio, etc.)
-- `Scenes/` - Game scenes and UI components
-- `Scripts/` - C# scripts for game logic
+## Status
 
-## License
-*Add your license information here*
-
-## Acknowledgments
-*Credits and acknowledgments*
+The Christmas 2026 prototype is in progress: local pass-and-play and play against bots. See `docs/plans/2026-12-10-christmas-prototype.md`.
