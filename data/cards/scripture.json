@@ -722,12 +722,12 @@
       "page": 56,
       "number": "56",
       "heading": "Meditation",
-      "text": "This book of the law shall not depart out of thy mouth; but thou shalt meditate therein day and night.",
+      "text": "But his delight is in the law of the LORD; and in his law doth he meditate day and night.",
       "reference": "Psalm 1:2",
-      "kjvChecked": false,
+      "kjvChecked": true,
       "edited": true,
-      "uncertain": true,
-      "note": "Heavily edited. Card was written as Joshua 1:8 (ref 'Joshua 1:8', now struck through). The rest of the verse from 'that thou mayest observe to do...' to '...good success' is struck through line by line, and a long diagonal line also runs through the first four lines, so the whole Joshua text may be intended as deleted. 'Psalm 1:2' is added in a different pen as the new reference, but the Psalm 1:2 text (KJV: 'But his delight is in the law of the LORD; and in his law doth he meditate day and night.') is NOT written on the card. Text given here is the un-struck remainder (Joshua 1:8a), so it does not match the reference."
+      "uncertain": false,
+      "note": "The card was written as Joshua 1:8, then most of it and the reference were crossed out and 'Psalm 1:2' written in, without the Psalm's words. Shows the KJV text of Psalm 1:2, following the author's correction (G13)."
     },
     {
       "id": "S057",
