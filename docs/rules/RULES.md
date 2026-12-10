@@ -36,6 +36,7 @@ Tags: [O] original, [I] interpretation pending confirmation (see Gaps), [D] digi
 - R6.2 [O] If a card applies to all players, each player in clockwise order resolves it, including whatever space they land on. [D] The order starts with the player to the drawer's left and ends with the drawer.
 - R6.3 [O] Keepable cards, such as Instant Means of Escape, go into the player's hand.
 - R6.4 [O] The Rapture card ends the game at once (see R11).
+- R6.5 [I] When the Activity deck runs out, the discard pile is shuffled into a new deck. Scripture and Fruit cards always go back to the bottom of their decks, so those decks never run out in play.
 
 ## R7 Scripture cards
 - R7.1 [O] Landing on a Scripture space draws a Scripture card. It is read aloud, then added to the hand.
