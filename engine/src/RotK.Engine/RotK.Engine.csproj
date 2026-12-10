@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <RootNamespace>RotK.Engine</RootNamespace>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+  <PropertyGroup>
+    <UnityProject>$(MSBuildThisFileDirectory)../../../game/Assets/_Project/</UnityProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <GameData Include="$(MSBuildThisFileDirectory)../../../data/**/*.json" />
+  </ItemGroup>
+  <!-- Copies the engine DLL and the game data into the Unity project. Newtonsoft is supplied by Unity's own package. -->
+  <Target Name="CopyToUnity" AfterTargets="Build" Condition="Exists('$(UnityProject)')">
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(UnityProject)Plugins/RotK.Engine/" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(GameData)" DestinationFolder="$(UnityProject)Resources/Data/%(RecursiveDir)" SkipUnchangedFiles="true" />
+  </Target>
+</Project>
