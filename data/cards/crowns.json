@@ -1,0 +1,22 @@
+{
+  "deck": "crowns",
+  "cards": [
+    { "id": "C-Righteousness", "image": "crownset/crownset_005.jpg", "page": 5, "crown": "Righteousness", "stars": 100,
+      "verse": "There is laid up for me a crown of righteousness, which the Lord, the righteous judge, shall give me at that day: and not to me only, but unto all them also that love his appearing.",
+      "reference": "2 Timothy 4:8", "note": "Verse on the back (crownset page 6)." },
+    { "id": "C-Life", "image": "crownset/crownset_007.jpg", "page": 7, "crown": "Life", "stars": 100,
+      "verse": "Blessed is the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him.",
+      "reference": "James 1:12", "note": "Verse on the back (crownset page 8)." },
+    { "id": "C-Rejoicing", "image": "crownset/crownset_001.jpg", "page": 1, "crown": "Rejoicing", "stars": 100,
+      "verse": "For what is our hope, or joy, or crown of rejoicing? Are not even ye in the presence of our Lord Jesus Christ at his coming?",
+      "reference": "1 Thessalonians 2:19", "note": "Verse on the back (crownset page 2)." },
+    { "id": "C-Glory", "image": "crownset/crownset_003.jpg", "page": 3, "crown": "Glory", "stars": 100,
+      "verse": "The elders which are among you I exhort... Feed the flock of God... being ensamples to the flock. And when the chief Shepherd shall appear, ye shall receive a crown of glory that fadeth not away.",
+      "reference": "1 Peter 5:1-4", "note": "Verse on the back (crownset page 4)." },
+    { "id": "C-Incorruption", "image": "crownset/crownset_009.jpg", "page": 9, "crown": "Incorruption", "stars": 100,
+      "verse": "They which run in a race run all, but one receiveth the prize... Now they do it to obtain a corruptible crown; but we an incorruptible.",
+      "reference": "1 Corinthians 9:24-25", "note": "The card reads \"I Cor 9:25, 26\"; the words quoted are from 9:24-25 (KJV). Verse on the back (crownset page 10)." }
+  ],
+  "skippedPages": [],
+  "countNotes": [ "The full crown set has 60 pages: 5 crowns x 6 copies, each a front (crown, 100 stars) and a back (verse). One entry per crown type is enough, since every player can hold each crown." ]
+}

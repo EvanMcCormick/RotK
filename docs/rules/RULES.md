@@ -86,6 +86,7 @@ Tags: [O] original, [I] interpretation pending confirmation (see Gaps), [D] digi
 - D2 Crowns are awarded automatically.
 - D3 Star totals are shown as numbers instead of star cards.
 - D4 Scripture is "read aloud" by showing the card. Text-to-speech comes after the prototype.
+- D5 The Children card (activity #65) says "move ahead 2 spaces for each child you have". When setting up a game, each player can enter how many children they have (default 0); bots have 0. Only this card uses the number.
 
 ## Gaps (questions for Derek and David: GitHub issue #2)
 The interpretations for G1 and G2 are drafted from Scripture and Pentecostal Assemblies of Canada (PAOC) teaching, as Derek suggested. They stand until David or the family confirm or correct them.
@@ -98,3 +99,30 @@ The interpretations for G1 and G2 are drafted from Scripture and Pentecostal Ass
 - G7 Does Promoted to Glory apply to the first player only, or to everyone?
 - G8 No space on the final board is labelled "Path of Sin". All nine lane entrances read "Temptation Sidetrack". Two of them (right column) share one very long purple lane of about 25 spaces with three Instant Escape crosses. Are the long purple lanes the Paths of Sin? For now, every lane is treated as a Temptation Sidetrack.
 - G9 The red verse space on the Gospel Road (board space M004) is illegible in the photos. What verse is it?
+- G10 The activity deck has 96 cards in the scans, but the board margin says 79 (78 + Rapture). Card #41 is missing from the scans. Should every copy be in the deck?
+- G11 The two Forgiveness cards (#50) say "go back 5" and "go back 3". Which is right? Both are kept for now.
+- G12 Two Meekness cards (8E, 8F) still cancel "Selfishness", while 8A–8D were corrected to "Greed". Treated as the same card (Greed, #71) for now.
+- G13 Scripture card #56 (Meditation) was written as Joshua 1:8. Most of the verse and its reference are crossed out, and "Psalm 1:2" is written in, but the Psalm's words never were. Should the card show Psalm 1:2 ("But his delight is in the law of the LORD; and in his law doth he meditate day and night.")? For now it shows the words left uncrossed, Joshua 1:8a.
+
+## Card effect types
+
+Activity cards carry their instruction as data in `data/cards/activity.json`. The engine understands these effect types (`engine/src/RotK.Engine/Cards/CardModels.cs`):
+
+| Type | Fields | Meaning |
+|---|---|---|
+| `Move` | `spaces` | The drawer moves; negative is backward. |
+| `MoveAll` | `spaces`, optional `scope` | Every player moves, in turn clockwise from the drawer (D3). `scope: "PathOfLife"` limits it to players already on the Path of Life. |
+| `MoveRolled` | `multiplier` | The drawer rolls the die and moves `multiplier` x the roll. |
+| `MoveTo` | `spaceId` | The drawer moves straight to a space. |
+| `LoseTurns` | `turns` | The drawer misses turns. |
+| `ExtraTurn` | | The drawer rolls again. |
+| `DrawFruit`, `DrawScripture` | `who` | The named player(s) draw a card: `Self`, `Left`, `Right`, `All`, `PlayersWithNoScripture`, `PlayersWithNoFruit`. |
+| `GiveScripture`, `GiveFruit` | `to`, `count` | The drawer hands cards (`"All"` or a number) to another player. |
+| `LoseScripture`, `LoseFruit` | `count` | The drawer returns cards to the bottom of the deck. |
+| `InstantEscape` | | Kept in hand (`keep: true`); escapes a sidetrack (R8.1d). |
+| `Rapture` | | Ends the game (R13). |
+| `BackToSidetrack` | optional `noScripture` | The drawer moves back to the nearest Temptation Sidetrack behind them and goes down it. With `noScripture`, Scripture cards can't be used to get out (Carnal Mind). If no sidetrack is behind them, nothing happens [I]. |
+| `MoveIfHoldsFruit` | `fruit`, `spaces` | The drawer moves only if they hold that Fruit card (Grace: Meekness, ahead 5). |
+| `MovePerChild` | `spaces` | The drawer moves `spaces` for each child they have (D5). |
+
+A card the vocabulary can't express has a `todo` and only awards its stars until it's resolved.

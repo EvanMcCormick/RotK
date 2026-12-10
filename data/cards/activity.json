@@ -1,0 +1,1961 @@
+{
+  "deck": "activity",
+  "cards": [
+    {
+      "id": "A001",
+      "image": "activity/activity_001.jpg",
+      "page": 1,
+      "number": "1",
+      "title": "Scripture memorization",
+      "alsoKnownAs": [],
+      "text": "You fail to memorize God's Word, and fall into sin.",
+      "instruction": "Give all your Scripture cards to person on your right.",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "GiveScripture",
+          "to": "Right",
+          "count": "All"
+        }
+      ],
+      "edited": true,
+      "uncertain": false,
+      "note": "Star crossed out (X). 'memorize' has an overwritten letter (likely s->z)."
+    },
+    {
+      "id": "A002",
+      "image": "activity/activity_002.jpg",
+      "page": 2,
+      "number": "2",
+      "title": "Witness",
+      "alsoKnownAs": [],
+      "text": "Your life is an example to others so that they find Christ as Saviour.",
+      "instruction": "Person on your left may draw a Fruit of the Spirit card.",
+      "stars": 10,
+      "keep": false,
+      "effects": [
+        {
+          "type": "DrawFruit",
+          "who": "Left"
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Ink blot over 'is'."
+    },
+    {
+      "id": "A003",
+      "image": "activity/activity_003.jpg",
+      "page": 3,
+      "number": "3",
+      "title": "Church attendance",
+      "alsoKnownAs": [],
+      "text": "You went to both church services on Sunday.",
+      "instruction": "Throw dice and move ahead 2X amount shown.",
+      "stars": 15,
+      "keep": false,
+      "effects": [
+        {
+          "type": "MoveRolled",
+          "multiplier": 2
+        }
+      ],
+      "edited": true,
+      "uncertain": true,
+      "note": "'Spin disciple spinner' crossed out and replaced with 'Throw dice'. Star number very faint/faded; looks like 15 but barely legible."
+    },
+    {
+      "id": "A004",
+      "image": "activity/activity_004.jpg",
+      "page": 4,
+      "number": "4",
+      "title": "Faith",
+      "alsoKnownAs": [],
+      "text": "Your faith is strengthened as you share God's Word.",
+      "instruction": "Players with no Scripture cards draw 1 card.",
+      "stars": 10,
+      "keep": false,
+      "effects": [
+        {
+          "type": "DrawScripture",
+          "who": "PlayersWithNoScripture"
+        }
+      ],
+      "edited": true,
+      "uncertain": false,
+      "note": "'Players' overwritten/corrected."
+    },
+    {
+      "id": "A005",
+      "image": "activity/activity_005.jpg",
+      "page": 5,
+      "number": "5",
+      "title": "Testimony",
+      "alsoKnownAs": [],
+      "text": "You maintain testimony at school.",
+      "instruction": "All players on Path of life move ahead 4 spaces.",
+      "stars": 15,
+      "keep": false,
+      "effects": [
+        {
+          "type": "MoveAll",
+          "spaces": 4,
+          "scope": "PathOfLife"
+        }
+      ],
+      "edited": true,
+      "uncertain": false,
+      "note": "'on Path of life' inserted above the line."
+    },
+    {
+      "id": "A006",
+      "image": "activity/activity_006.jpg",
+      "page": 6,
+      "number": "6",
+      "title": "Lack of faithfulness",
+      "alsoKnownAs": [],
+      "text": "Rain! Many of the congregation stay home from church.",
+      "instruction": "All players go back 3 spaces.",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "MoveAll",
+          "spaces": -3
+        }
+      ],
+      "edited": true,
+      "uncertain": false,
+      "note": "Star empty. 'Lack of' added above title; a word scribbled out before the instruction."
+    },
+    {
+      "id": "A007",
+      "image": "activity/activity_007.jpg",
+      "page": 7,
+      "number": "7",
+      "title": "Temptation",
+      "alsoKnownAs": [],
+      "text": "You overcame a temptation!",
+      "instruction": "Collect 15 star points.",
+      "stars": 15,
+      "keep": false,
+      "effects": [],
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "A008",
+      "image": "activity/activity_008.jpg",
+      "page": 8,
+      "number": "7",
+      "title": "Temptation",
+      "alsoKnownAs": [],
+      "text": "You overcame a temptation.",
+      "instruction": "Collect 15 star points.",
+      "stars": 15,
+      "keep": false,
+      "effects": [],
+      "edited": false,
+      "uncertain": true,
+      "note": "Variant card (block capitals, number top right). The 'a' is mostly hidden under the star outline; title spelled 'Temaptation'-like."
+    },
+    {
+      "id": "A009",
+      "image": "activity/activity_009.jpg",
+      "page": 9,
+      "number": "7",
+      "title": "Temptation",
+      "alsoKnownAs": [],
+      "text": "You overcame temptation.",
+      "instruction": "Collect 15 star points.",
+      "stars": 15,
+      "keep": false,
+      "effects": [],
+      "edited": false,
+      "uncertain": false,
+      "note": "Title written 'Tematation' on card."
+    },
+    {
+      "id": "A010",
+      "image": "activity/activity_010.jpg",
+      "page": 10,
+      "number": "7",
+      "title": "Temptation",
+      "alsoKnownAs": [],
+      "text": "You overcame a temptation.",
+      "instruction": "Collect 15 star points.",
+      "stars": 15,
+      "keep": false,
+      "effects": [],
+      "edited": false,
+      "uncertain": false,
+      "note": "Variant card (block capitals)."
+    },
+    {
+      "id": "A011",
+      "image": "activity/activity_011.jpg",
+      "page": 11,
+      "number": "7",
+      "title": "Temptation",
+      "alsoKnownAs": [],
+      "text": "You overcame temptation.",
+      "instruction": "Collect 15 star points.",
+      "stars": 15,
+      "keep": false,
+      "effects": [],
+      "edited": false,
+      "uncertain": false,
+      "note": "Variant card (block capitals)."
+    },
+    {
+      "id": "A012",
+      "image": "activity/activity_012.jpg",
+      "page": 12,
+      "number": "7",
+      "title": "Temptation",
+      "alsoKnownAs": [],
+      "text": "You overcame temptation.",
+      "instruction": "Collect 15 star points.",
+      "stars": 15,
+      "keep": false,
+      "effects": [],
+      "edited": false,
+      "uncertain": false,
+      "note": "Variant card (block capitals)."
+    },
+    {
+      "id": "A013",
+      "image": "activity/activity_013.jpg",
+      "page": 13,
+      "number": "8",
+      "title": "Will of God",
+      "alsoKnownAs": [],
+      "text": "God's will for your life is revealed as you read the Bible.",
+      "instruction": "",
+      "stars": 10,
+      "keep": false,
+      "effects": [],
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "A014",
+      "image": "activity/activity_014.jpg",
+      "page": 14,
+      "number": "9",
+      "title": "Lack of Bible reading",
+      "alsoKnownAs": [],
+      "text": "Didn't read Bible today.",
+      "instruction": "Go back 3 spaces.",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": -3
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Star crossed out (X). Variant card (block capitals)."
+    },
+    {
+      "id": "A015",
+      "image": "activity/activity_015.jpg",
+      "page": 15,
+      "number": "9",
+      "title": "Lack of Bible reading",
+      "alsoKnownAs": [],
+      "text": "Didn't read Bible today.",
+      "instruction": "Go back 3 squares.",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": -3
+        }
+      ],
+      "edited": true,
+      "uncertain": false,
+      "note": "Star crossed out (X). 'Lack of' added above title."
+    },
+    {
+      "id": "A016",
+      "image": "activity/activity_016.jpg",
+      "page": 16,
+      "number": "10",
+      "title": "Prayer",
+      "alsoKnownAs": [
+        "Lack of Prayer"
+      ],
+      "text": "Didn't pray today.",
+      "instruction": "Go back 3 squares.",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": -3
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Star crossed out (X)."
+    },
+    {
+      "id": "A017",
+      "image": "activity/activity_017.jpg",
+      "page": 17,
+      "number": "11",
+      "title": "Tithing",
+      "alsoKnownAs": [],
+      "text": "Didn't tithe your income.",
+      "instruction": "Go back 3 spaces.",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": -3
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Star empty apart from a faint mark. Ink smudge/water damage over 'spaces'."
+    },
+    {
+      "id": "A018",
+      "image": "activity/activity_018.jpg",
+      "page": 18,
+      "number": "12",
+      "title": "Fear",
+      "alsoKnownAs": [],
+      "text": "You overcame fear in your life.",
+      "instruction": "Collect 15 star points.",
+      "stars": 15,
+      "keep": false,
+      "effects": [],
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "A019",
+      "image": "activity/activity_019.jpg",
+      "page": 19,
+      "number": "13",
+      "title": "Depression",
+      "alsoKnownAs": [],
+      "text": "You overcame mental depression.",
+      "instruction": "Collect 15 star points.",
+      "stars": 15,
+      "keep": false,
+      "effects": [],
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "A020",
+      "image": "activity/activity_020.jpg",
+      "page": 20,
+      "number": "14",
+      "title": "Courage",
+      "alsoKnownAs": [],
+      "text": "As you seek God He gives you courage to face each new day.",
+      "instruction": "Move ahead 3 spaces.",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": 3
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Star empty."
+    },
+    {
+      "id": "A021",
+      "image": "activity/activity_021.jpg",
+      "page": 21,
+      "number": "15",
+      "title": "Patience",
+      "alsoKnownAs": [],
+      "text": "You have learned that trials in your life can be good. They teach you patience.",
+      "instruction": "Move ahead 3 spaces.",
+      "stars": 5,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": 3
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "A022",
+      "image": "activity/activity_022.jpg",
+      "page": 22,
+      "number": "16",
+      "title": "Peace",
+      "alsoKnownAs": [],
+      "text": "You overcame anxiety by letting the peace of God rule in your heart.",
+      "instruction": "Collect 15 star points.",
+      "stars": 15,
+      "keep": false,
+      "effects": [],
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "A023",
+      "image": "activity/activity_023.jpg",
+      "page": 23,
+      "number": "17",
+      "title": "Sin",
+      "alsoKnownAs": [],
+      "text": "You are lukewarm spiritually because of unconfessed sin in your life.",
+      "instruction": "Go back to last sidetrack and go down it.",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "BackToSidetrack"
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Star crossed out (X)."
+    },
+    {
+      "id": "A024",
+      "image": "activity/activity_024.jpg",
+      "page": 24,
+      "number": "18",
+      "title": "Grief",
+      "alsoKnownAs": [],
+      "text": "God comforts you during the loss of a loved one.",
+      "instruction": "Move ahead 3 spaces.",
+      "stars": 15,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": 3
+        }
+      ],
+      "edited": true,
+      "uncertain": false,
+      "note": "'Go forward' crossed out and replaced with 'Move ahead'."
+    },
+    {
+      "id": "A025",
+      "image": "activity/activity_025.jpg",
+      "page": 25,
+      "number": "19",
+      "title": "Resurrection",
+      "alsoKnownAs": [],
+      "text": "As a Christian you can look forward to seeing your loved ones who have died in Christ.",
+      "instruction": "Move ahead 2 spaces.",
+      "stars": 5,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": 2
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Stain on left edge."
+    },
+    {
+      "id": "A026",
+      "image": "activity/activity_026.jpg",
+      "page": 26,
+      "number": "20",
+      "title": "Doubt",
+      "alsoKnownAs": [],
+      "text": "You overcame doubt in your life by reading God's word.",
+      "instruction": "Move ahead 3 spaces.",
+      "stars": 15,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": 3
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "A027",
+      "image": "activity/activity_027.jpg",
+      "page": 27,
+      "number": "21",
+      "title": "Confidence",
+      "alsoKnownAs": [],
+      "text": "You can do all things through Christ who strengthens you. Phillipians 4:13",
+      "instruction": "Move ahead 3 spaces.",
+      "stars": 10,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": 3
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Reference spelled 'Phillipians' on card."
+    },
+    {
+      "id": "A028",
+      "image": "activity/activity_028.jpg",
+      "page": 28,
+      "number": "22",
+      "title": "Prayer",
+      "alsoKnownAs": [],
+      "text": "You receive strength physically, spiritually & mentally as you seek God.",
+      "instruction": "Move ahead 3 spaces.",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": 3
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Star empty."
+    },
+    {
+      "id": "A029",
+      "image": "activity/activity_029.jpg",
+      "page": 29,
+      "number": "23",
+      "title": "Troubles",
+      "alsoKnownAs": [],
+      "text": "God has promised not to remove your troubles, but go with you through them.",
+      "instruction": "Move ahead 3 spaces.",
+      "stars": 15,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": 3
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "A030",
+      "image": "activity/activity_030.jpg",
+      "page": 30,
+      "number": "24",
+      "title": "Worry",
+      "alsoKnownAs": [],
+      "text": "You are worried about tomorrow instead of being content with today.",
+      "instruction": "Go back 3 spaces.",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": -3
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Star crossed out (X). Variant card (block capitals)."
+    },
+    {
+      "id": "A031",
+      "image": "activity/activity_031.jpg",
+      "page": 31,
+      "number": "24",
+      "title": "Worry",
+      "alsoKnownAs": [],
+      "text": "You are worried about tomorrow, instead of being content with today.",
+      "instruction": "Move back 3 spaces.",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": -3
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Star crossed out (X)."
+    },
+    {
+      "id": "A032",
+      "image": "activity/activity_032.jpg",
+      "page": 32,
+      "number": "25",
+      "title": "Physical sickness",
+      "alsoKnownAs": [],
+      "text": "You exercise your faith, and God heals your physical problem.",
+      "instruction": "Move forward 7 spaces.",
+      "stars": 15,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": 7
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "A033",
+      "image": "activity/activity_033.jpg",
+      "page": 33,
+      "number": "26",
+      "title": "Financial troubles",
+      "alsoKnownAs": [],
+      "text": "You failed to apply the principle of tithing to your life. You are now in serious financial trouble.",
+      "instruction": "Go back 3 spaces.",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": -3
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Star crossed out (X). Variant card (block capitals); bottom edge stained/torn but text legible."
+    },
+    {
+      "id": "A034",
+      "image": "activity/activity_034.jpg",
+      "page": 34,
+      "number": "26",
+      "title": "Financial troubles",
+      "alsoKnownAs": [],
+      "text": "You failed to apply the principle of tithing to your life - you are now in serious financial trouble.",
+      "instruction": "Go back 3 spaces.",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": -3
+        }
+      ],
+      "edited": true,
+      "uncertain": false,
+      "note": "Star crossed out (X). 'You' inserted above; 'principle' corrected; 'Go back' crossed out and rewritten above. 'now' may be written 'nowe'."
+    },
+    {
+      "id": "A035",
+      "image": "activity/activity_035.jpg",
+      "page": 35,
+      "number": "27",
+      "title": "Security",
+      "alsoKnownAs": [],
+      "text": "You are looking to your job, other people and the bank for security instead of God.",
+      "instruction": "Go back 5 spaces.",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": -5
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Star crossed out (X)."
+    },
+    {
+      "id": "A036",
+      "image": "activity/activity_036.jpg",
+      "page": 36,
+      "number": "27",
+      "title": "Security",
+      "alsoKnownAs": [],
+      "text": "You are looking to your job, other people and the bank for your security instead of God.",
+      "instruction": "Go back 5 spaces.",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": -5
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Star crossed out (X). Variant card (block capitals)."
+    },
+    {
+      "id": "A037",
+      "image": "activity/activity_037.jpg",
+      "page": 37,
+      "number": "28",
+      "title": "Marriage",
+      "alsoKnownAs": [],
+      "text": "Congratulations! God has lead you to the person who will be your partner for life!",
+      "instruction": "Move ahead 5 spaces.",
+      "stars": 10,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": 5
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "A038",
+      "image": "activity/activity_038.jpg",
+      "page": 38,
+      "number": "29",
+      "title": "Deserted",
+      "alsoKnownAs": [],
+      "text": "Your loved ones desert you, but God never leaves you or forsakes you.",
+      "instruction": "Move ahead 3 spaces.",
+      "stars": 5,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": 3
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "A039",
+      "image": "activity/activity_039.jpg",
+      "page": 39,
+      "number": "30",
+      "title": "Confused",
+      "alsoKnownAs": [],
+      "text": "You do not understand God's ways - but are willing to trust His leading.",
+      "instruction": "Move ahead 2 spaces.",
+      "stars": 10,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": 2
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "A040",
+      "image": "activity/activity_040.jpg",
+      "page": 40,
+      "number": "31",
+      "title": "Waiting",
+      "alsoKnownAs": [],
+      "text": "Sometimes you become impatient. But as you wait on God He shows you the path to follow.",
+      "instruction": "",
+      "stars": 10,
+      "keep": false,
+      "effects": [],
+      "edited": false,
+      "uncertain": false,
+      "note": "No action line."
+    },
+    {
+      "id": "A041",
+      "image": "activity/activity_041.jpg",
+      "page": 41,
+      "number": "32",
+      "title": "Prayer of faith",
+      "alsoKnownAs": [],
+      "text": "You call for the elders of the church to annoint you and pray, prayer of faith. According to James 5: God heals you.",
+      "instruction": "Move ahead 3 spaces.",
+      "stars": 5,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": 3
+        }
+      ],
+      "edited": true,
+      "uncertain": false,
+      "note": "Verse number after 'James 5:' is scribbled out with no replacement. 'annoint' spelled so on card."
+    },
+    {
+      "id": "A042",
+      "image": "activity/activity_042.jpg",
+      "page": 42,
+      "number": "33",
+      "title": "Love",
+      "alsoKnownAs": [],
+      "text": "God's love was shown when Christ died for our sins.",
+      "instruction": "Move ahead 5 spaces.",
+      "stars": 25,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": 5
+        }
+      ],
+      "edited": true,
+      "uncertain": false,
+      "note": "A word ('to'?) scribbled out after 'shown'."
+    },
+    {
+      "id": "A043",
+      "image": "activity/activity_043.jpg",
+      "page": 43,
+      "number": "34",
+      "title": "Salvation",
+      "alsoKnownAs": [],
+      "text": "We are saved from eternal separation from God, because Christ died for us.",
+      "instruction": "Move ahead 10 spaces.",
+      "stars": 25,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": 10
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "A044",
+      "image": "activity/activity_044.jpg",
+      "page": 44,
+      "number": "35",
+      "title": "Eternity",
+      "alsoKnownAs": [],
+      "text": "Everlasting life is a reality to those who believe in Jesus.",
+      "instruction": "Move ahead 5 spaces.",
+      "stars": 25,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": 5
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "A045",
+      "image": "activity/activity_045.jpg",
+      "page": 45,
+      "number": "36",
+      "title": "Victory",
+      "alsoKnownAs": [],
+      "text": "With Christ - death and the grave are defeated foes.",
+      "instruction": "Move ahead 3 spaces.",
+      "stars": 15,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": 3
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "A046",
+      "image": "activity/activity_046.jpg",
+      "page": 46,
+      "number": "37",
+      "title": "Praise",
+      "alsoKnownAs": [],
+      "text": "As God's people praise Him, miracles happen in their lives.",
+      "instruction": "All players move ahead 3 spaces - including anyone sidetrack[?]",
+      "stars": 10,
+      "keep": false,
+      "effects": [
+        {
+          "type": "MoveAll",
+          "spaces": 3
+        }
+      ],
+      "edited": true,
+      "uncertain": true,
+      "note": "Title not underlined. '- including anyone sidetrack(ed)' added later in small writing; explicitly includes players on sidetracks, so no PathOfLife scope."
+    },
+    {
+      "id": "A047",
+      "image": "activity/activity_047.jpg",
+      "page": 47,
+      "number": "38",
+      "title": "Serving God",
+      "alsoKnownAs": [],
+      "text": "You are divided in your loyalties. Trying to serve God and money.",
+      "instruction": "Go back to nearest sidetrack - go down it.",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "BackToSidetrack"
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Star crossed out (X)."
+    },
+    {
+      "id": "A048",
+      "image": "activity/activity_048.jpg",
+      "page": 48,
+      "number": "38",
+      "title": "Serving God",
+      "alsoKnownAs": [],
+      "text": "You are divided in your loyalties trying to serve God & money.",
+      "instruction": "Go back to nearest sidetrack and go down it.",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "BackToSidetrack"
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Star crossed out (X). Variant card (block capitals)."
+    },
+    {
+      "id": "A049",
+      "image": "activity/activity_049.jpg",
+      "page": 49,
+      "number": "39",
+      "title": "Obedience",
+      "alsoKnownAs": [],
+      "text": "We show God we love Him by our obedience to Him.",
+      "instruction": "Draw 1 fruit and 2 scripture cards",
+      "stars": 10,
+      "keep": false,
+      "effects": [
+        {
+          "type": "DrawFruit",
+          "who": "Self"
+        },
+        {
+          "type": "DrawScripture",
+          "who": "Self"
+        },
+        {
+          "type": "DrawScripture",
+          "who": "Self"
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Multiple draws expressed as repeated effects."
+    },
+    {
+      "id": "A050",
+      "image": "activity/activity_050.jpg",
+      "page": 50,
+      "number": "40",
+      "title": "Carnal mind",
+      "alsoKnownAs": [],
+      "text": "You go your own way and leave God out of your plans.",
+      "instruction": "Go back to nearest temptation sidetrack. May not use scripture cards.",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "BackToSidetrack",
+          "noScripture": true
+        }
+      ],
+      "edited": true,
+      "uncertain": false,
+      "note": "'longest' crossed out and replaced by 'nearest'; 'back' inserted; 'May not use scripture cards' added in different pen. Star crossed out (X)."
+    },
+    {
+      "id": "A051",
+      "image": "activity/activity_051.jpg",
+      "page": 51,
+      "number": "40",
+      "title": "Carnal mind",
+      "alsoKnownAs": [],
+      "text": "You go your own way and leave God out of your plans.",
+      "instruction": "Go back to nearest temptation sidetrack. May not use scripture cards to get out.",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "BackToSidetrack",
+          "noScripture": true
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Block-capital rewrite. Right edge damaged/cropped: 'temptation' and 'out' partly cut off. Star stained, contains small mark, treated as X."
+    },
+    {
+      "id": "A052",
+      "image": "activity/activity_052.jpg",
+      "page": 52,
+      "number": "42",
+      "title": "Grace",
+      "alsoKnownAs": [],
+      "text": "Bible says: God resisteth the proud and giveth grace to the humble. I Peter 5:5",
+      "instruction": "If you have fruit card, Meekness move ahead 5 spaces.",
+      "stars": 10,
+      "keep": false,
+      "effects": [
+        {
+          "type": "MoveIfHoldsFruit",
+          "fruit": "Meekness",
+          "spaces": 5
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "A053",
+      "image": "activity/activity_053.jpg",
+      "page": 53,
+      "number": "43",
+      "title": "Holy Spirit",
+      "alsoKnownAs": [],
+      "text": "Power to witness, guiding into all truth, magnifying God in other tongues - these are the benefits of the Baptism of the Holy Spirit",
+      "instruction": "Move ahead 7 spaces",
+      "stars": 10,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": 7
+        }
+      ],
+      "edited": true,
+      "uncertain": false,
+      "note": "'your' crossed out before 'other tongues'."
+    },
+    {
+      "id": "A054",
+      "image": "activity/activity_054.jpg",
+      "page": 54,
+      "number": "44",
+      "title": "God's faithfulness",
+      "alsoKnownAs": [],
+      "text": "He is there all the time - no matter what the circumstances.",
+      "instruction": "Move ahead 3 spaces",
+      "stars": 5,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": 3
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "A055",
+      "image": "activity/activity_055.jpg",
+      "page": 55,
+      "number": "45",
+      "title": "Church",
+      "alsoKnownAs": [],
+      "text": "Church - a people who gather together for fellowship, teaching, edification and worship.",
+      "instruction": "Draw a scripture card",
+      "stars": 10,
+      "keep": false,
+      "effects": [
+        {
+          "type": "DrawScripture",
+          "who": "Self"
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "A056",
+      "image": "activity/activity_056.jpg",
+      "page": 56,
+      "number": "46",
+      "title": "Stewardship",
+      "alsoKnownAs": [],
+      "text": "God has shown you that stewardship is not just money - but giving of our time, talents and abilities.",
+      "instruction": "Move ahead 5 squares and draw 2 scripture cards",
+      "stars": 5,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": 5
+        },
+        {
+          "type": "DrawScripture",
+          "who": "Self"
+        },
+        {
+          "type": "DrawScripture",
+          "who": "Self"
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "A057",
+      "image": "activity/activity_057.jpg",
+      "page": 57,
+      "number": "47",
+      "title": "Satan",
+      "alsoKnownAs": [],
+      "text": "You forgot to resist the devil.",
+      "instruction": "Go back to last temptation sidetrack",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "BackToSidetrack"
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Block-capital version. Star X."
+    },
+    {
+      "id": "A058",
+      "image": "activity/activity_058.jpg",
+      "page": 58,
+      "number": "47",
+      "title": "Satan",
+      "alsoKnownAs": [],
+      "text": "You forgot to resist the devil.",
+      "instruction": "Go back to last temptation sidetrack.",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "BackToSidetrack"
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Star X."
+    },
+    {
+      "id": "A059",
+      "image": "activity/activity_059.jpg",
+      "page": 59,
+      "number": "48",
+      "title": "Return of Christ",
+      "alsoKnownAs": [],
+      "text": "You are waiting and ready for His return.",
+      "instruction": "Move ahead 3 square. Draw 3 scripture cards",
+      "stars": 10,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": 3
+        },
+        {
+          "type": "DrawScripture",
+          "who": "Self"
+        },
+        {
+          "type": "DrawScripture",
+          "who": "Self"
+        },
+        {
+          "type": "DrawScripture",
+          "who": "Self"
+        }
+      ],
+      "edited": true,
+      "uncertain": false,
+      "note": "'ahead' inserted with caret. 'square' singular as written."
+    },
+    {
+      "id": "A060",
+      "image": "activity/activity_060.jpg",
+      "page": 60,
+      "number": "49",
+      "title": "Rapture card",
+      "alsoKnownAs": [],
+      "text": "Game over!",
+      "instruction": "",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Rapture"
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Card fully coloured orange; star empty."
+    },
+    {
+      "id": "A061",
+      "image": "activity/activity_061.jpg",
+      "page": 61,
+      "number": "50",
+      "title": "Forgiveness",
+      "alsoKnownAs": [],
+      "text": "You have not forgiven someone who has hurt you.",
+      "instruction": "Go back 5 spaces",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": -5
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Star X. Differs from page 062 (block-capital version says 3 spaces)."
+    },
+    {
+      "id": "A062",
+      "image": "activity/activity_062.jpg",
+      "page": 62,
+      "number": "50",
+      "title": "Forgiveness",
+      "alsoKnownAs": [],
+      "text": "You have not forgiven someone who has hurt you.",
+      "instruction": "Go back 3 spaces.",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": -3
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Block-capital version; star X. Differs from page 061 (5 spaces)."
+    },
+    {
+      "id": "A063",
+      "image": "activity/activity_063.jpg",
+      "page": 63,
+      "number": "51",
+      "title": "Vengeance",
+      "alsoKnownAs": [],
+      "text": "You vow to get even with someone. God says that's His job.",
+      "instruction": "Go back 3 spaces",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": -3
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Block-capital version; star X."
+    },
+    {
+      "id": "A064",
+      "image": "activity/activity_064.jpg",
+      "page": 64,
+      "number": "51",
+      "title": "Vengeance",
+      "alsoKnownAs": [],
+      "text": "You vow to get even with someone. God says; that's His job.",
+      "instruction": "Go back 3 squares",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": -3
+        }
+      ],
+      "edited": true,
+      "uncertain": false,
+      "note": "Second digit of card number overwritten/blotted; reads 51. Star X."
+    },
+    {
+      "id": "A065",
+      "image": "activity/activity_065.jpg",
+      "page": 65,
+      "number": "52",
+      "title": "Christian fellowship",
+      "alsoKnownAs": [],
+      "text": "Your faith is strong as you fellowship with people of like faith.",
+      "instruction": "Move ahead 5 spaces",
+      "stars": 10,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": 5
+        }
+      ],
+      "edited": true,
+      "uncertain": false,
+      "note": "Card number second digit overwritten (renumbered) to 52."
+    },
+    {
+      "id": "A066",
+      "image": "activity/activity_066.jpg",
+      "page": 66,
+      "number": "53",
+      "title": "Commission",
+      "alsoKnownAs": [],
+      "text": "You are fulfilling God's commission to go into all the world and preach the Gospel",
+      "instruction": "Move ahead 5 spaces",
+      "stars": 10,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": 5
+        }
+      ],
+      "edited": true,
+      "uncertain": false,
+      "note": "Card number second digit overwritten (renumbered) to 53."
+    },
+    {
+      "id": "A067",
+      "image": "activity/activity_067.jpg",
+      "page": 67,
+      "number": "54",
+      "title": "Confession",
+      "alsoKnownAs": [],
+      "text": "If what you have in your heart is real - you will confess and speak of it to others.",
+      "instruction": "Because you are doing this collect 3 scripture cards",
+      "stars": 10,
+      "keep": false,
+      "effects": [
+        {
+          "type": "DrawScripture",
+          "who": "Self"
+        },
+        {
+          "type": "DrawScripture",
+          "who": "Self"
+        },
+        {
+          "type": "DrawScripture",
+          "who": "Self"
+        }
+      ],
+      "edited": true,
+      "uncertain": false,
+      "note": "'you' crossed out and replaced by 'what'. Card number overwritten to 54."
+    },
+    {
+      "id": "A068",
+      "image": "activity/activity_068.jpg",
+      "page": 68,
+      "number": "55",
+      "title": "Wisdom",
+      "alsoKnownAs": [],
+      "text": "When you ask God for wisdom to make decisions, your life is becoming Christ centred, instead of self-centred.",
+      "instruction": "",
+      "stars": 15,
+      "keep": false,
+      "effects": [],
+      "edited": true,
+      "uncertain": false,
+      "note": "A word blotted out before 'Your'. Card number overwritten to 55. No action line."
+    },
+    {
+      "id": "A069",
+      "image": "activity/activity_069.jpg",
+      "page": 69,
+      "number": "56",
+      "title": "Meditation",
+      "alsoKnownAs": [],
+      "text": "The growing Christian doesn't just read the Bible - they meditate upon it's promises and how they apply to their lives",
+      "instruction": "",
+      "stars": 10,
+      "keep": false,
+      "effects": [],
+      "edited": true,
+      "uncertain": false,
+      "note": "'He' crossed out, 'They' written above in pencil; 's' of 'meditates' blotted; 'upon it's promises and how they apply to their lives' added in faint pencil. Card number overwritten to 56. No action line."
+    },
+    {
+      "id": "A070",
+      "image": "activity/activity_070.jpg",
+      "page": 70,
+      "number": "57",
+      "title": "Creative thought",
+      "alsoKnownAs": [],
+      "text": "When you let God direct your life - He will give you creative thoughts, as you commit your works unto Him. Prov 16:3",
+      "instruction": "",
+      "stars": 10,
+      "keep": false,
+      "effects": [],
+      "edited": true,
+      "uncertain": false,
+      "note": "Card number overwritten to 57. Star value faint. No action line."
+    },
+    {
+      "id": "A071",
+      "image": "activity/activity_071.jpg",
+      "page": 71,
+      "number": "58",
+      "title": "Trust",
+      "alsoKnownAs": [],
+      "text": "People may fail you but God never will as you put your trust in Him.",
+      "instruction": "",
+      "stars": 5,
+      "keep": false,
+      "effects": [],
+      "edited": true,
+      "uncertain": false,
+      "note": "Card number overwritten to 58. No action line."
+    },
+    {
+      "id": "A072",
+      "image": "activity/activity_072.jpg",
+      "page": 72,
+      "number": "59",
+      "title": "Truth",
+      "alsoKnownAs": [],
+      "text": "You have learned that the work of the Holy Spirit is to guide you into all truth",
+      "instruction": "",
+      "stars": 5,
+      "keep": false,
+      "effects": [],
+      "edited": true,
+      "uncertain": false,
+      "note": "'You have learned that' added in faint pencil above. Card number overwritten to 59. No action line."
+    },
+    {
+      "id": "A073",
+      "image": "activity/activity_073.jpg",
+      "page": 73,
+      "number": "60",
+      "title": "Answered prayer",
+      "alsoKnownAs": [],
+      "text": "God knows your needs, even before you ask; but He wants you to ask.",
+      "instruction": "",
+      "stars": 5,
+      "keep": false,
+      "effects": [],
+      "edited": true,
+      "uncertain": false,
+      "note": "Card number overwritten to 60. No action line."
+    },
+    {
+      "id": "A074",
+      "image": "activity/activity_074.jpg",
+      "page": 74,
+      "number": "61",
+      "title": "Secret prayer",
+      "alsoKnownAs": [],
+      "text": "In your secret place of communication with God - God speaks to you - and honours your prayers publicly",
+      "instruction": "",
+      "stars": 10,
+      "keep": false,
+      "effects": [],
+      "edited": false,
+      "uncertain": false,
+      "note": "No action line."
+    },
+    {
+      "id": "A075",
+      "image": "activity/activity_075.jpg",
+      "page": 75,
+      "number": "62",
+      "title": "Hate",
+      "alsoKnownAs": [],
+      "text": "Because you have hate in your heart God is unable to speak to you.",
+      "instruction": "Give up all your scripture cards and go back to nearest temptation sidetrack",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "LoseScripture",
+          "count": "All"
+        },
+        {
+          "type": "BackToSidetrack"
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Block-capital version; star X."
+    },
+    {
+      "id": "A076",
+      "image": "activity/activity_076.jpg",
+      "page": 76,
+      "number": "62",
+      "title": "Hate",
+      "alsoKnownAs": [],
+      "text": "Because you have hate in your heart God is unable to speak to you.",
+      "instruction": "1) Give up all scripture cards 2) Go back to nearest temptation sidetrack",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "LoseScripture",
+          "count": "All"
+        },
+        {
+          "type": "BackToSidetrack"
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Star X; 'Card' at edge, may be 'Cards'."
+    },
+    {
+      "id": "A077",
+      "image": "activity/activity_077.jpg",
+      "page": 77,
+      "number": "63",
+      "title": "Salvation",
+      "alsoKnownAs": [],
+      "text": "God's promise to you, includes your whole family coming to know love and serve God.",
+      "instruction": "",
+      "stars": 25,
+      "keep": false,
+      "effects": [],
+      "edited": false,
+      "uncertain": false,
+      "note": "Orange marker streaks across top. Star value faint. No action line."
+    },
+    {
+      "id": "A078",
+      "image": "activity/activity_078.jpg",
+      "page": 78,
+      "number": "64",
+      "title": "Holy Spirit",
+      "alsoKnownAs": [],
+      "text": "You have allowed the Holy Spirit to comfort you, in a time of sadness.",
+      "instruction": "",
+      "stars": 10,
+      "keep": false,
+      "effects": [],
+      "edited": false,
+      "uncertain": false,
+      "note": "No action line."
+    },
+    {
+      "id": "A079",
+      "image": "activity/activity_079.jpg",
+      "page": 79,
+      "number": "65",
+      "title": "Children",
+      "alsoKnownAs": [],
+      "text": "Your children have followed your example and have become mature Christians",
+      "instruction": "Move ahead 2 spaces for each child you have.",
+      "stars": 25,
+      "keep": false,
+      "effects": [
+        {
+          "type": "MovePerChild",
+          "spaces": 2
+        }
+      ],
+      "edited": true,
+      "uncertain": false,
+      "note": "Margin note 'Add to computer file' and a small star mark beside instruction. Star value appears overwritten; reads 25."
+    },
+    {
+      "id": "A080",
+      "image": "activity/activity_080.jpg",
+      "page": 80,
+      "number": "66",
+      "title": "Marriage",
+      "alsoKnownAs": [],
+      "text": "Your home is a place of quietness from the hurly burly of the world.",
+      "instruction": "",
+      "stars": 10,
+      "keep": false,
+      "effects": [],
+      "edited": false,
+      "uncertain": false,
+      "note": "No action line."
+    },
+    {
+      "id": "A081",
+      "image": "activity/activity_081.jpg",
+      "page": 81,
+      "number": "67",
+      "title": "Spiritual growth",
+      "alsoKnownAs": [],
+      "text": "You have applied God's word to your life and have grown and matured in Christ",
+      "instruction": "",
+      "stars": 10,
+      "keep": false,
+      "effects": [],
+      "edited": false,
+      "uncertain": false,
+      "note": "No action line."
+    },
+    {
+      "id": "A082",
+      "image": "activity/activity_082.jpg",
+      "page": 82,
+      "number": "68",
+      "title": "Fellowship",
+      "alsoKnownAs": [],
+      "text": "Attended New Years Eve fellowship with other believers",
+      "instruction": "Go forward 2 spaces",
+      "stars": 5,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": 2
+        }
+      ],
+      "edited": true,
+      "uncertain": false,
+      "note": "Original star value scribbled out; '5' written in a circle beside the star."
+    },
+    {
+      "id": "A083",
+      "image": "activity/activity_083.jpg",
+      "page": 83,
+      "number": "69",
+      "title": "Sadness",
+      "alsoKnownAs": [],
+      "text": "Sadness of the heart is the result of not allowing the Holy Spirit to comfort & guide you.",
+      "instruction": "Miss a turn - (and look to God for comfort)",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "LoseTurns",
+          "turns": 1
+        }
+      ],
+      "edited": true,
+      "uncertain": false,
+      "note": "'to' and '& guide' inserted. Star X."
+    },
+    {
+      "id": "A084",
+      "image": "activity/activity_084.jpg",
+      "page": 84,
+      "number": "69",
+      "title": "Sadness",
+      "alsoKnownAs": [],
+      "text": "Sadness of heart is the result of not allowing the Holy Spirit to comfort and guide you.",
+      "instruction": "Miss a turn and look to God for comfort.",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "LoseTurns",
+          "turns": 1
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Block-capital version; star X."
+    },
+    {
+      "id": "A085",
+      "image": "activity/activity_085.jpg",
+      "page": 85,
+      "number": "70",
+      "title": "Impatient",
+      "alsoKnownAs": [],
+      "text": "Your impatience to get ahead of traffic resulted in a $50 speeding ticket",
+      "instruction": "Miss your next regular turn",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "LoseTurns",
+          "turns": 1
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Number written in both top corners. Star X."
+    },
+    {
+      "id": "A086",
+      "image": "activity/activity_086.jpg",
+      "page": 86,
+      "number": "70",
+      "title": "Impatient",
+      "alsoKnownAs": [],
+      "text": "Your impatience to get ahead of traffic resulted in a $50.00 speeding ticket.",
+      "instruction": "Miss your next regular turn.",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "LoseTurns",
+          "turns": 1
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Block-capital version; star X."
+    },
+    {
+      "id": "A087",
+      "image": "activity/activity_087.jpg",
+      "page": 87,
+      "number": "71",
+      "title": "Greed",
+      "alsoKnownAs": [
+        "Selfishness"
+      ],
+      "text": "The principal of giving to others has not been planted in your life",
+      "instruction": "Go back 5 spaces",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": -5
+        }
+      ],
+      "edited": true,
+      "uncertain": false,
+      "note": "Title 'Selfish' crossed out and replaced by 'Greed'. Body in pencil. Star X."
+    },
+    {
+      "id": "A088",
+      "image": "activity/activity_088.jpg",
+      "page": 88,
+      "number": "71",
+      "title": "Greed",
+      "alsoKnownAs": [
+        "Selfishness"
+      ],
+      "text": "The principal of giving to others has not been planted in your life.",
+      "instruction": "Go back 5 spaces.",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": -5
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Block-capital version; star X."
+    },
+    {
+      "id": "A089",
+      "image": "activity/activity_089.jpg",
+      "page": 89,
+      "number": "72",
+      "title": "Over indulgence",
+      "alsoKnownAs": [],
+      "text": "You have been on a eating binge.",
+      "instruction": "Go back 2 spaces for gluttony.",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": -2
+        }
+      ],
+      "edited": true,
+      "uncertain": false,
+      "note": "Misspelt 'gluteny' crossed out, 'gluttony' written above. Star X."
+    },
+    {
+      "id": "A090",
+      "image": "activity/activity_090.jpg",
+      "page": 90,
+      "number": "72",
+      "title": "Over indulgence",
+      "alsoKnownAs": [],
+      "text": "You have been on an eating binge.",
+      "instruction": "Go back 2 spaces",
+      "stars": 0,
+      "keep": false,
+      "effects": [
+        {
+          "type": "Move",
+          "spaces": -2
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Star X."
+    },
+    {
+      "id": "A091",
+      "image": "activity/activity_091.jpg",
+      "page": 91,
+      "number": "73",
+      "title": "Instant escape card",
+      "alsoKnownAs": [],
+      "text": "But God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way of escape, that ye may be able to bear it.",
+      "instruction": "Save or play. Only one card may be held at a time",
+      "stars": 0,
+      "keep": true,
+      "effects": [
+        {
+          "type": "InstantEscape"
+        }
+      ],
+      "edited": true,
+      "uncertain": false,
+      "note": "Instant Escape card; 'save or play' means the player may hold it (only one may be held at a time). Number 73 top-right; 'a' inserted with caret. No reference written. Star empty."
+    },
+    {
+      "id": "A092",
+      "image": "activity/activity_092.jpg",
+      "page": 92,
+      "number": "73",
+      "title": "Instant escape card",
+      "alsoKnownAs": [],
+      "text": "But God is faithful who will not suffer you to be tempted, above that ye are able; but will with the temptation also make a way of escape, that ye may be able to bear it. 1 Cor 10:13",
+      "instruction": "Play or save - only one card may be held",
+      "stars": 0,
+      "keep": true,
+      "effects": [
+        {
+          "type": "InstantEscape"
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Instant Escape card; 'save or play' means the player may hold it (only one may be held at a time). Star empty."
+    },
+    {
+      "id": "A093",
+      "image": "activity/activity_093.jpg",
+      "page": 93,
+      "number": "73",
+      "title": "Instant escape card",
+      "alsoKnownAs": [],
+      "text": "But God is faithful who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way of escape, that ye may be able to bear it. I Cor 10:13",
+      "instruction": "Save or play. Only one card may be held at a time",
+      "stars": 0,
+      "keep": true,
+      "effects": [
+        {
+          "type": "InstantEscape"
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Instant Escape card; 'save or play' means the player may hold it (only one may be held at a time). Star empty."
+    },
+    {
+      "id": "A094",
+      "image": "activity/activity_094.jpg",
+      "page": 94,
+      "number": "73",
+      "title": "Instant escape card",
+      "alsoKnownAs": [],
+      "text": "But God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way of escape that ye may be able to bear it. I Cor 10:13",
+      "instruction": "Save or play. Only one card may be held at a time",
+      "stars": 0,
+      "keep": true,
+      "effects": [
+        {
+          "type": "InstantEscape"
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Instant Escape card; 'save or play' means the player may hold it (only one may be held at a time). Star empty."
+    },
+    {
+      "id": "A095",
+      "image": "activity/activity_095.jpg",
+      "page": 95,
+      "number": "73",
+      "title": "Instant escape card",
+      "alsoKnownAs": [],
+      "text": "\"But God is faithful who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it.\" I Cor 10:13",
+      "instruction": "Play or save for future use. Only one card may be held",
+      "stars": 0,
+      "keep": true,
+      "effects": [
+        {
+          "type": "InstantEscape"
+        }
+      ],
+      "edited": true,
+      "uncertain": false,
+      "note": "Instant Escape card; 'save or play' means the player may hold it (only one may be held at a time). Block-capital version; card says 'a way to escape' (KJV: 'of escape'). Star filled red with a blacked-out value; 'only one card may be held' added in pencil."
+    },
+    {
+      "id": "A096",
+      "image": "activity/activity_096.jpg",
+      "page": 96,
+      "number": "73",
+      "title": "Instant escape card",
+      "alsoKnownAs": [],
+      "text": "But God is faithful who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way of escape, that ye be able to bear it. I Cor 10:13",
+      "instruction": "Save or play. Only one card may be held at a time!",
+      "stars": 0,
+      "keep": true,
+      "effects": [
+        {
+          "type": "InstantEscape"
+        }
+      ],
+      "edited": false,
+      "uncertain": false,
+      "note": "Instant Escape card; 'save or play' means the player may hold it (only one may be held at a time). Card omits 'may' ('that ye be able'). Star empty."
+    }
+  ],
+  "skippedPages": [
+    {
+      "page": 97,
+      "image": "activity/activity_097.jpg",
+      "reason": "Card back reading 'Activity card'."
+    }
+  ],
+  "countNotes": [
+    "Activity: 96 physical cards, 73 numbered designs (#41 is missing from the scans). Several designs have 2 to 6 copies, including 6 Temptation and 6 Instant Escape cards. The board margin's 79 (78 + Rapture) probably counts an earlier deck, or counts some copies once. Every copy is kept, so draws use the real deck's odds.",
+    "Forgiveness (#50) has two copies with different values: go back 5 (page 61) and go back 3 (page 62). Both are kept as written."
+  ]
+}

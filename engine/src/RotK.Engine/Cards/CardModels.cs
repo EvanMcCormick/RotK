@@ -9,6 +9,12 @@ namespace RotK.Engine.Cards
         Move, MoveAll, MoveRolled, MoveTo, LoseTurns, ExtraTurn,
         DrawFruit, DrawScripture, GiveScripture, GiveFruit, LoseScripture, LoseFruit,
         InstantEscape, Rapture,
+        /// <summary>Move back to the nearest Temptation Sidetrack behind the drawer and go down it.</summary>
+        BackToSidetrack,
+        /// <summary>Move <c>spaces</c> only if the drawer holds a Fruit card of type <c>fruit</c>.</summary>
+        MoveIfHoldsFruit,
+        /// <summary>Move <c>spaces</c> for each child the player has (set per player at game setup, D5).</summary>
+        MovePerChild,
     }
 
     public enum Who { Self, Left, Right, All, PlayersWithNoScripture, PlayersWithNoFruit }
@@ -28,6 +34,9 @@ namespace RotK.Engine.Cards
         /// <summary>Limits who an all-player effect applies to, e.g. "PathOfLife".</summary>
         public string? Scope { get; set; }
         public string? SpaceId { get; set; }
+        public FruitType? Fruit { get; set; }
+        /// <summary>For BackToSidetrack: the player may not hand in Scripture cards to get out.</summary>
+        public bool NoScripture { get; set; }
 
         public bool CountIsAll => Count == "All";
         public int CountNumber => int.TryParse(Count, out var n) ? n : 0;
@@ -51,6 +60,8 @@ namespace RotK.Engine.Cards
     public sealed class ActivityCard : CardBase
     {
         public string Title { get; set; } = "";
+        /// <summary>Other names Fruit cards use for this card (e.g. "Lack of Prayer" for the Prayer card).</summary>
+        public List<string> AlsoKnownAs { get; set; } = new List<string>();
         public string Text { get; set; } = "";
         public string Instruction { get; set; } = "";
         public int Stars { get; set; }
