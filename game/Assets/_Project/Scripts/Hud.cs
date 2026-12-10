@@ -132,6 +132,12 @@ namespace RotK.Game
                 _banner.text = Who(cur) + (_s.IsBot(cur) ? " (computer) is playing" : "'s turn");
                 _bannerBar.color = Color.Lerp(UiKit.Navy, Palette.Players[_s.Seats[cur].Color], 0.18f);
             }
+            else
+            {
+                _banner.text = "The game is over";
+                _hint.text = "";
+                _bannerBar.color = UiKit.Navy;
+            }
         }
 
         public void SetHint(string text) => _hint.text = text;
@@ -163,8 +169,15 @@ namespace RotK.Game
             var stars = UiKit.Label("Stars", row.transform, $"{p.Stars}\n<size=16>stars</size>", 30, UiKit.Gold, TextAnchor.UpperRight, FontStyle.Bold);
             stars.rectTransform.Place(Vector2.zero, Vector2.one, new Vector2(24, 0), new Vector2(-14, -8));
 
-            string crowns = p.Crowns.Count == 0 ? "No crowns yet" : string.Join(", ", p.Crowns.Select(c => c == CrownType.Righteousness ? "Righteousness" : c == CrownType.Incorruption ? "Incorruptible" : c.ToString()));
-            var line2 = UiKit.Label("Crowns", row.transform, "Crowns: " + crowns, 18, UiKit.Muted, TextAnchor.MiddleLeft);
+            string crowns = p.Crowns.Count == 0 ? "No crowns yet" : string.Join(", ", p.Crowns.Select(c => c switch
+            {
+                CrownType.Righteousness => p.Crowns.Count > 3 ? "Righteous." : "Righteousness",
+                CrownType.Incorruption => "Incorruptible",
+                CrownType.Rejoicing => p.Crowns.Count > 3 ? "Rejoice" : "Rejoicing",
+                _ => c.ToString(),
+            }));
+            var line2 = UiKit.Label("Crowns", row.transform, "Crowns: " + crowns, p.Crowns.Count > 3 ? 16 : 18, UiKit.Muted, TextAnchor.MiddleLeft);
+            line2.horizontalOverflow = HorizontalWrapMode.Overflow;
             line2.rectTransform.Place(new Vector2(0, 1), new Vector2(1, 1), new Vector2(24, -70), new Vector2(-90, -46));
             string status = Status(p);
             var line3 = UiKit.Label("Cards", row.transform,

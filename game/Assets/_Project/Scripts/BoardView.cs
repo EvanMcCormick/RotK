@@ -99,7 +99,7 @@ namespace RotK.Game
             var c = WorldPos(spaceId);
             if (seats <= 1) return c;
             float a = seat / (float)seats * Mathf.PI * 2f + 0.4f;
-            return c + new Vector3(Mathf.Cos(a), 0, Mathf.Sin(a)) * 0.085f;
+            return c + new Vector3(Mathf.Cos(a), 0, Mathf.Sin(a)) * 0.095f;
         }
 
         public void ClearTokens()
@@ -128,6 +128,20 @@ namespace RotK.Game
                 Tokens[i].SpaceId = id;
                 Tokens[i].transform.position = SlotPos(id, i, Tokens.Count);
             }
+        }
+
+        DieView? _die;
+
+        /// <summary>Tumbles the 3D die onto the table beside a token, landing with <paramref name="value"/> on top.</summary>
+        public IEnumerator RollDie(int value, Vector3 near)
+        {
+            _die ??= DieView.Create(transform);
+            if (_die == null) yield break;
+            var cam = Camera.main;
+            var side = cam != null ? Vector3.ProjectOnPlane(cam.transform.right, Vector3.up).normalized : Vector3.right;
+            var toward = cam != null ? -Vector3.ProjectOnPlane(cam.transform.forward, Vector3.up).normalized : Vector3.back;
+            var land = near + side * 0.42f + toward * 0.12f + Vector3.up * 0.08f;
+            yield return _die.Roll(value, land, side);
         }
 
         public IEnumerator MoveToken(int seat, IReadOnlyList<string> path)
@@ -172,14 +186,16 @@ namespace RotK.Game
             {
                 var m = Instantiate(model, go.transform);
                 m.transform.localPosition = Vector3.zero;
-                foreach (var r in m.GetComponentsInChildren<Renderer>()) r.sharedMaterial = mat;
+                m.transform.localRotation = Quaternion.identity;
+                foreach (var r in m.GetComponentsInChildren<Renderer>()) { r.sharedMaterial = mat; r.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.On; }
+                go.transform.localScale = Vector3.one * 0.85f;
             }
             else
             {
                 go.AddComponent<MeshFilter>().sharedMesh = _cone ??= ConeMesh();
                 go.AddComponent<MeshRenderer>().sharedMaterial = mat;
+                go.transform.localScale = Vector3.one * 1.5f;
             }
-            go.transform.localScale = Vector3.one * 1.5f;
             var v = go.AddComponent<TokenView>();
             v.Seat = seat;
             return v;
@@ -215,6 +231,80 @@ namespace RotK.Game
             mesh.RecalculateNormals();
             mesh.RecalculateBounds();
             return mesh;
+        }
+    }
+
+    /// <summary>The Blender die. Which face shows which number is read from the pip geometry, so axis conversions cannot get it wrong.</summary>
+    public sealed class DieView : MonoBehaviour
+    {
+        readonly Dictionary<int, Vector3> _faceUp = new Dictionary<int, Vector3>();
+
+        public static DieView? Create(Transform parent)
+        {
+            var model = Resources.Load<GameObject>("Models/die");
+            if (model == null) return null;
+            var go = Instantiate(model, parent);
+            go.name = "Die";
+            var v = go.AddComponent<DieView>();
+            var mf = go.GetComponentInChildren<MeshFilter>();
+            var mr = go.GetComponentInChildren<MeshRenderer>();
+            if (mf == null || mr == null) return v;
+            var mesh = mf.sharedMesh;
+            var ivory = BoardView.NewLit(new Color(0.94f, 0.91f, 0.82f), 0.65f);
+            var black = BoardView.NewLit(new Color(0.05f, 0.04f, 0.04f), 0.4f);
+            var mats = new Material[mesh.subMeshCount];
+            int pipSub = -1;
+            for (int i = 0; i < mats.Length; i++)
+            {
+                bool pip = i < mr.sharedMaterials.Length && mr.sharedMaterials[i] != null && mr.sharedMaterials[i].name.Contains("Pip");
+                mats[i] = pip ? black : ivory;
+                if (pip) pipSub = i;
+            }
+            if (pipSub < 0 && mats.Length > 1) { pipSub = 1; mats[1] = black; }
+            mr.sharedMaterials = mats;
+            if (pipSub >= 0) v.ReadFaces(mesh, pipSub, mf.transform, go.transform);
+            go.SetActive(false);
+            return v;
+        }
+
+        void ReadFaces(Mesh mesh, int pipSub, Transform meshT, Transform root)
+        {
+            var verts = mesh.vertices;
+            var counts = new Dictionary<Vector3, HashSet<int>>();
+            foreach (int i in mesh.GetTriangles(pipSub))
+            {
+                // Direction in the die root's space, snapped to the nearest axis.
+                var p = root.InverseTransformPoint(meshT.TransformPoint(verts[i]));
+                var a = new Vector3(Mathf.Abs(p.x), Mathf.Abs(p.y), Mathf.Abs(p.z));
+                Vector3 dir = a.x >= a.y && a.x >= a.z ? new Vector3(Mathf.Sign(p.x), 0, 0)
+                            : a.y >= a.z ? new Vector3(0, Mathf.Sign(p.y), 0) : new Vector3(0, 0, Mathf.Sign(p.z));
+                if (!counts.TryGetValue(dir, out var set)) counts[dir] = set = new HashSet<int>();
+                set.Add(i);
+            }
+            int value = 1;
+            foreach (var kv in System.Linq.Enumerable.OrderBy(counts, kv => kv.Value.Count)) _faceUp[value++] = kv.Key;
+        }
+
+        public IEnumerator Roll(int value, Vector3 land, Vector3 side)
+        {
+            gameObject.SetActive(true);
+            var start = land - side * 0.5f + Vector3.up * 0.5f;
+            var spin = Random.rotation;
+            var dir = _faceUp.TryGetValue(value, out var d) ? d : Vector3.up;
+            var final = Quaternion.AngleAxis(Random.Range(0f, 360f), Vector3.up) * Quaternion.FromToRotation(dir, Vector3.up);
+            var axis = Random.onUnitSphere;
+            const float dur = 0.75f;
+            for (float t = 0; t < 1f; t += Time.deltaTime / dur)
+            {
+                float e = 1f - (1f - t) * (1f - t);
+                var pos = Vector3.Lerp(start, land, e);
+                pos.y = land.y + Mathf.Abs(Mathf.Cos(t * Mathf.PI * 1.5f)) * 0.5f * (1f - t);
+                transform.position = pos;
+                transform.rotation = Quaternion.Slerp(spin * Quaternion.AngleAxis((1f - t) * 720f, axis), final, e * e);
+                yield return null;
+            }
+            transform.position = land;
+            transform.rotation = final;
         }
     }
 }

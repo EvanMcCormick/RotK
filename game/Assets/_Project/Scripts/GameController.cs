@@ -248,7 +248,9 @@ namespace RotK.Game
                     break;
                 case DieRolled d:
                     _hud.SetHint("");
+                    StartCoroutine(_board.RollDie(d.Value, _board.Tokens[d.Player].transform.position));
                     yield return _hud.RollDie(d.Value);
+                    yield return Wait(0.3f);
                     break;
                 case TokenMoved m:
                     _cam.FocusOn(_board.Tokens[m.Player].transform);
