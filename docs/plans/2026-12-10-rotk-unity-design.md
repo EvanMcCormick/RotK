@@ -26,7 +26,7 @@ The earlier Godot attempt (a main menu and music) is discarded. Nothing is porte
 
 ## 1. Architecture
 
-There is one Unity 6 project (6000.6, Universal Render Pipeline) for all platforms, with a lighter graphics profile on mobile. There are four layers, and each depends only on the one below it.
+There is one Unity 6 project (6000.7.0f1, Universal Render Pipeline) for all platforms, with a lighter graphics profile on mobile. There are four layers, and each depends only on the one below it.
 
 1. **Rules engine.** Plain C# with no Unity dependency.
    - Holds the full game state: positions, hands, decks, stars, crowns, turn order and the end-game clock.
@@ -34,7 +34,7 @@ There is one Unity 6 project (6000.6, Universal Render Pipeline) for all platfor
    - It acts as the Steward.
    - Random numbers come from a recorded seed, so games can be replayed exactly.
 2. **Game data.**
-   - `board.json` holds the 185 spaces, their links and the sidetrack and Path of Sin branches.
+   - `board.json` holds the board's spaces (155 per the margin statistics), their links and the sidetrack and Path of Sin branches.
    - `cards.json` holds the 410 cards.
    - Card effects are written as data (for example `{"type": "AllPlayersMove", "spaces": -3}`), so fixing a transcription never needs a code change.
 3. **Session layer.** One interface covers both local and online games.
@@ -66,7 +66,7 @@ There is one Unity 6 project (6000.6, Universal Render Pipeline) for all platfor
   - its place in the path order and its links
   - for branches, the space it leaves from and where it returns to
   - any printed text
-- It must match the statistics printed in the board margin: 185 spaces, 37 activity, 17 fruit, 9 scripture, 5 crown, 11 instant escape and 10 picture or blank.
+- It is checked against the statistics printed in the board margin: 155 spaces in total, with 5 crown, 27 activity, 18 fruit, 9 scripture, 11 instant escape, 7 bonus-point and 10 extra (printed scripture or blank). The board went through eight blueprint revisions, so any mismatch is documented rather than forced to fit.
 - Evan signs it off against an overlay drawn on the photos.
 
 **Cards: `cards.json` and a review sheet, `cards.xlsx`.**
