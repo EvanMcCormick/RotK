@@ -96,3 +96,5 @@ The interpretations for G1 and G2 are drafted from Scripture and Pentecostal Ass
 - G5 What happens on an overshoot into Heaven (R12.3)?
 - G6 How does movement on a sidetrack or Path of Sin lane work (R8.3)?
 - G7 Does Promoted to Glory apply to the first player only, or to everyone?
+- G8 No space on the final board is labelled "Path of Sin". All nine lane entrances read "Temptation Sidetrack". Two of them (right column) share one very long purple lane of about 25 spaces with three Instant Escape crosses. Are the long purple lanes the Paths of Sin? For now, every lane is treated as a Temptation Sidetrack.
+- G9 The red verse space on the Gospel Road (board space M004) is illegible in the photos. What verse is it?

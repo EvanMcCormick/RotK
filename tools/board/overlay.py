@@ -22,9 +22,12 @@ def render(board_path, image_path, out_path):
     font = ImageFont.load_default(size=max(10, w // 160))
     pos = {s["id"]: (s["x"] * w, s["y"] * h) for s in board["spaces"]}
     for s in board["spaces"]:
-        for n in s.get("next", []) + (s.get("lane") or []):
+        for n in s.get("next", []):
             if n in pos:
                 draw.line([pos[s["id"]], pos[n]], fill="magenta", width=max(1, r // 3))
+        chain = [s["id"]] + [n for n in (s.get("lane") or []) if n in pos]
+        if len(chain) > 1:
+            draw.line([pos[i] for i in chain], fill="orange", width=max(1, r // 3))
     for s in board["spaces"]:
         x, y = pos[s["id"]]
         draw.ellipse([x - r, y - r, x + r, y + r], fill=COLORS.get(s["type"], "red"), outline="black", width=2)

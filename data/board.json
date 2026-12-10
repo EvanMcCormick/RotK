@@ -1,0 +1,1784 @@
+{
+  "version": 1,
+  "meta": {
+    "image": "board/board_rectified.jpg",
+    "source": "Hand-mapped 2026-12-10 from board_rectified.jpg and close-up photos; main path order follows the arrows.",
+    "expectedCounts": {
+      "Total": 155,
+      "Crown": 5,
+      "Activity": 27,
+      "Fruit": 18,
+      "Scripture": 9,
+      "InstantEscape": 11,
+      "BonusPoints": 7,
+      "Extra": 10
+    },
+    "countNotes": [
+      "Total: 178 mapped = 88 main-path spaces + 90 sidetrack-lane spaces (11 of them Instant Escape). Lane divider lines are hard to see in the photo, so lane lengths are estimates; the margin's 155 may predate the final revision or count lanes differently. All action categories (Crown, Activity, Fruit, Scripture, Instant Escape, Bonus) match the margin exactly.",
+      "Extra: 7 mapped (6 printed verses + the blank space after Promoted to Glory). The margin's 10 probably also counts Enter Path of Life, Promoted to Glory and the Gates, which are typed separately here."
+    ]
+  },
+  "spaces": [
+    {
+      "id": "M001",
+      "type": "Start",
+      "label": "Gospel Road",
+      "color": "#F4E27A",
+      "x": 0.055,
+      "y": 0.37,
+      "next": [
+        "M002"
+      ]
+    },
+    {
+      "id": "M002",
+      "type": "Verse",
+      "label": "For all have sinned, and come short of the glory of God. Rom 3:23",
+      "color": "#E8731A",
+      "x": 0.05,
+      "y": 0.46,
+      "next": [
+        "M003"
+      ]
+    },
+    {
+      "id": "M003",
+      "type": "Verse",
+      "label": "The wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord. Rom 6:23",
+      "color": "#2EA35A",
+      "x": 0.05,
+      "y": 0.535,
+      "next": [
+        "M004"
+      ]
+    },
+    {
+      "id": "M004",
+      "type": "Verse",
+      "label": "(verse text illegible in photo)",
+      "color": "#D7263D",
+      "x": 0.05,
+      "y": 0.61,
+      "next": [
+        "M005"
+      ]
+    },
+    {
+      "id": "M005",
+      "type": "Verse",
+      "label": "But as many as received him, to them gave he power to become the sons of God. John 1:12",
+      "color": "#F08CA0",
+      "x": 0.05,
+      "y": 0.68,
+      "next": [
+        "M006"
+      ]
+    },
+    {
+      "id": "M006",
+      "type": "Verse",
+      "label": "For God so loved the world... John 3:16",
+      "color": "#F4E27A",
+      "x": 0.09,
+      "y": 0.79,
+      "next": [
+        "M007"
+      ]
+    },
+    {
+      "id": "M007",
+      "type": "Crown",
+      "crown": "Righteousness",
+      "color": "#1F8FC9",
+      "x": 0.2,
+      "y": 0.8,
+      "next": [
+        "M008"
+      ]
+    },
+    {
+      "id": "M008",
+      "type": "EnterPathOfLife",
+      "label": "Enter Path of Life",
+      "color": "#E8731A",
+      "x": 0.24,
+      "y": 0.8,
+      "next": [
+        "M009"
+      ]
+    },
+    {
+      "id": "M009",
+      "type": "Activity",
+      "color": "#2EA35A",
+      "x": 0.28,
+      "y": 0.8,
+      "next": [
+        "M010"
+      ]
+    },
+    {
+      "id": "M010",
+      "type": "Fruit",
+      "color": "#D7263D",
+      "x": 0.32,
+      "y": 0.8,
+      "next": [
+        "M011"
+      ]
+    },
+    {
+      "id": "M011",
+      "type": "Activity",
+      "color": "#F08CA0",
+      "x": 0.36,
+      "y": 0.8,
+      "next": [
+        "M012"
+      ]
+    },
+    {
+      "id": "M012",
+      "type": "Activity",
+      "color": "#1F8FC9",
+      "x": 0.4,
+      "y": 0.8,
+      "next": [
+        "M013"
+      ]
+    },
+    {
+      "id": "M013",
+      "type": "TemptationSidetrack",
+      "color": "#E8731A",
+      "x": 0.44,
+      "y": 0.8,
+      "next": [
+        "M014"
+      ],
+      "lane": [
+        "T01-1",
+        "T01-2",
+        "T01-3",
+        "T01-4",
+        "T01-5",
+        "T01-6"
+      ]
+    },
+    {
+      "id": "M014",
+      "type": "BonusPoints",
+      "label": "Lessons Learned",
+      "stars": 20,
+      "color": "#F4E27A",
+      "x": 0.52,
+      "y": 0.785,
+      "next": [
+        "M015"
+      ]
+    },
+    {
+      "id": "M015",
+      "type": "Scripture",
+      "color": "#E8731A",
+      "x": 0.545,
+      "y": 0.725,
+      "next": [
+        "M016"
+      ]
+    },
+    {
+      "id": "M016",
+      "type": "Activity",
+      "color": "#2EA35A",
+      "x": 0.545,
+      "y": 0.685,
+      "next": [
+        "M017"
+      ]
+    },
+    {
+      "id": "M017",
+      "type": "Fruit",
+      "color": "#D7263D",
+      "x": 0.545,
+      "y": 0.645,
+      "next": [
+        "M018"
+      ]
+    },
+    {
+      "id": "M018",
+      "type": "Activity",
+      "color": "#F08CA0",
+      "x": 0.545,
+      "y": 0.61,
+      "next": [
+        "M019"
+      ]
+    },
+    {
+      "id": "M019",
+      "type": "BonusPoints",
+      "label": "Overcoming",
+      "stars": 60,
+      "color": "#F4E27A",
+      "x": 0.51,
+      "y": 0.545,
+      "next": [
+        "M020"
+      ]
+    },
+    {
+      "id": "M020",
+      "type": "Fruit",
+      "color": "#1F8FC9",
+      "x": 0.45,
+      "y": 0.533,
+      "next": [
+        "M021"
+      ]
+    },
+    {
+      "id": "M021",
+      "type": "Scripture",
+      "color": "#E8731A",
+      "x": 0.405,
+      "y": 0.533,
+      "next": [
+        "M022"
+      ]
+    },
+    {
+      "id": "M022",
+      "type": "Activity",
+      "color": "#2EA35A",
+      "x": 0.365,
+      "y": 0.533,
+      "next": [
+        "M023"
+      ]
+    },
+    {
+      "id": "M023",
+      "type": "Fruit",
+      "color": "#D7263D",
+      "x": 0.325,
+      "y": 0.533,
+      "next": [
+        "M024"
+      ]
+    },
+    {
+      "id": "M024",
+      "type": "TemptationSidetrack",
+      "color": "#2EA35A",
+      "x": 0.28,
+      "y": 0.533,
+      "next": [
+        "M025"
+      ],
+      "lane": [
+        "T02-1",
+        "T02-2",
+        "T02-3",
+        "T02-4",
+        "T02-5",
+        "T02-6",
+        "T02-7"
+      ]
+    },
+    {
+      "id": "M025",
+      "type": "Crown",
+      "crown": "Life",
+      "color": "#F08CA0",
+      "x": 0.235,
+      "y": 0.533,
+      "next": [
+        "M026"
+      ]
+    },
+    {
+      "id": "M026",
+      "type": "BonusPoints",
+      "label": "Personal Growth in Christ",
+      "stars": 40,
+      "color": "#F4E27A",
+      "x": 0.14,
+      "y": 0.51,
+      "next": [
+        "M027"
+      ]
+    },
+    {
+      "id": "M027",
+      "type": "Activity",
+      "color": "#E8731A",
+      "x": 0.137,
+      "y": 0.445,
+      "next": [
+        "M028"
+      ]
+    },
+    {
+      "id": "M028",
+      "type": "Fruit",
+      "color": "#1F8FC9",
+      "x": 0.137,
+      "y": 0.405,
+      "next": [
+        "M029"
+      ]
+    },
+    {
+      "id": "M029",
+      "type": "Scripture",
+      "color": "#2EA35A",
+      "x": 0.137,
+      "y": 0.37,
+      "next": [
+        "M030"
+      ]
+    },
+    {
+      "id": "M030",
+      "type": "Activity",
+      "color": "#D7263D",
+      "x": 0.137,
+      "y": 0.33,
+      "next": [
+        "M031"
+      ]
+    },
+    {
+      "id": "M031",
+      "type": "BonusPoints",
+      "label": "Lessons Learned",
+      "stars": 20,
+      "color": "#F4E27A",
+      "x": 0.14,
+      "y": 0.27,
+      "next": [
+        "M032"
+      ]
+    },
+    {
+      "id": "M032",
+      "type": "Fruit",
+      "color": "#F08CA0",
+      "x": 0.24,
+      "y": 0.25,
+      "next": [
+        "M033"
+      ]
+    },
+    {
+      "id": "M033",
+      "type": "Activity",
+      "color": "#1F8FC9",
+      "x": 0.28,
+      "y": 0.25,
+      "next": [
+        "M034"
+      ]
+    },
+    {
+      "id": "M034",
+      "type": "Activity",
+      "color": "#E8731A",
+      "x": 0.32,
+      "y": 0.25,
+      "next": [
+        "M035"
+      ]
+    },
+    {
+      "id": "M035",
+      "type": "TemptationSidetrack",
+      "color": "#7B4BA8",
+      "x": 0.355,
+      "y": 0.25,
+      "next": [
+        "M036"
+      ],
+      "lane": [
+        "T03-1",
+        "T03-2",
+        "T03-3",
+        "T03-4",
+        "T03-5",
+        "T03-6",
+        "T03-7",
+        "T03-8",
+        "T03-9",
+        "T03-10",
+        "T03-11",
+        "T03-12",
+        "T03-13",
+        "T03-14",
+        "T03-15",
+        "T03-16",
+        "T03-17"
+      ]
+    },
+    {
+      "id": "M036",
+      "type": "Crown",
+      "crown": "Rejoicing",
+      "color": "#2EA35A",
+      "x": 0.395,
+      "y": 0.25,
+      "next": [
+        "M037"
+      ]
+    },
+    {
+      "id": "M037",
+      "type": "Fruit",
+      "color": "#D7263D",
+      "x": 0.44,
+      "y": 0.25,
+      "next": [
+        "M038"
+      ]
+    },
+    {
+      "id": "M038",
+      "type": "Scripture",
+      "color": "#F08CA0",
+      "x": 0.48,
+      "y": 0.25,
+      "next": [
+        "M039"
+      ]
+    },
+    {
+      "id": "M039",
+      "type": "Activity",
+      "color": "#1F8FC9",
+      "x": 0.52,
+      "y": 0.25,
+      "next": [
+        "M040"
+      ]
+    },
+    {
+      "id": "M040",
+      "type": "BonusPoints",
+      "label": "Personal Growth in Christ",
+      "stars": 40,
+      "color": "#F4E27A",
+      "x": 0.6,
+      "y": 0.27,
+      "next": [
+        "M041"
+      ]
+    },
+    {
+      "id": "M041",
+      "type": "Fruit",
+      "color": "#E8731A",
+      "x": 0.63,
+      "y": 0.335,
+      "next": [
+        "M042"
+      ]
+    },
+    {
+      "id": "M042",
+      "type": "Activity",
+      "color": "#2EA35A",
+      "x": 0.63,
+      "y": 0.37,
+      "next": [
+        "M043"
+      ]
+    },
+    {
+      "id": "M043",
+      "type": "Activity",
+      "color": "#D7263D",
+      "x": 0.63,
+      "y": 0.41,
+      "next": [
+        "M044"
+      ]
+    },
+    {
+      "id": "M044",
+      "type": "Fruit",
+      "color": "#F08CA0",
+      "x": 0.63,
+      "y": 0.445,
+      "next": [
+        "M045"
+      ]
+    },
+    {
+      "id": "M045",
+      "type": "TemptationSidetrack",
+      "color": "#D7263D",
+      "x": 0.63,
+      "y": 0.475,
+      "next": [
+        "M046"
+      ],
+      "lane": [
+        "T04-1",
+        "T04-2",
+        "T04-3",
+        "T04-4",
+        "T04-5",
+        "T04-6",
+        "T04-7",
+        "T04-8",
+        "T04-9",
+        "T04-10",
+        "T04-11",
+        "T04-12"
+      ]
+    },
+    {
+      "id": "M046",
+      "type": "Scripture",
+      "color": "#1F8FC9",
+      "x": 0.63,
+      "y": 0.51,
+      "next": [
+        "M047"
+      ]
+    },
+    {
+      "id": "M047",
+      "type": "Activity",
+      "color": "#E8731A",
+      "x": 0.63,
+      "y": 0.545,
+      "next": [
+        "M048"
+      ]
+    },
+    {
+      "id": "M048",
+      "type": "Fruit",
+      "color": "#2EA35A",
+      "x": 0.63,
+      "y": 0.58,
+      "next": [
+        "M049"
+      ]
+    },
+    {
+      "id": "M049",
+      "type": "Activity",
+      "color": "#D7263D",
+      "x": 0.63,
+      "y": 0.61,
+      "next": [
+        "M050"
+      ]
+    },
+    {
+      "id": "M050",
+      "type": "Activity",
+      "color": "#F08CA0",
+      "x": 0.63,
+      "y": 0.645,
+      "next": [
+        "M051"
+      ]
+    },
+    {
+      "id": "M051",
+      "type": "Fruit",
+      "color": "#1F8FC9",
+      "x": 0.63,
+      "y": 0.68,
+      "next": [
+        "M052"
+      ]
+    },
+    {
+      "id": "M052",
+      "type": "Scripture",
+      "color": "#E8731A",
+      "x": 0.63,
+      "y": 0.715,
+      "next": [
+        "M053"
+      ]
+    },
+    {
+      "id": "M053",
+      "type": "BonusPoints",
+      "label": "Overcoming",
+      "stars": 60,
+      "color": "#F4E27A",
+      "x": 0.65,
+      "y": 0.778,
+      "next": [
+        "M054"
+      ]
+    },
+    {
+      "id": "M054",
+      "type": "Activity",
+      "color": "#2EA35A",
+      "x": 0.727,
+      "y": 0.8,
+      "next": [
+        "M055"
+      ]
+    },
+    {
+      "id": "M055",
+      "type": "Fruit",
+      "color": "#D7263D",
+      "x": 0.769,
+      "y": 0.8,
+      "next": [
+        "M056"
+      ]
+    },
+    {
+      "id": "M056",
+      "type": "TemptationSidetrack",
+      "color": "#1F8FC9",
+      "x": 0.81,
+      "y": 0.8,
+      "next": [
+        "M057"
+      ],
+      "lane": [
+        "T05-1",
+        "T05-2",
+        "T05-3",
+        "T05-4",
+        "T05-5",
+        "T05-6"
+      ]
+    },
+    {
+      "id": "M057",
+      "type": "Crown",
+      "crown": "Glory",
+      "color": "#F08CA0",
+      "x": 0.849,
+      "y": 0.8,
+      "next": [
+        "M058"
+      ]
+    },
+    {
+      "id": "M058",
+      "type": "BonusPoints",
+      "label": "Brought People to Christ",
+      "stars": 100,
+      "color": "#F4E27A",
+      "x": 0.91,
+      "y": 0.78,
+      "next": [
+        "M059"
+      ]
+    },
+    {
+      "id": "M059",
+      "type": "Activity",
+      "color": "#1F8FC9",
+      "x": 0.955,
+      "y": 0.72,
+      "next": [
+        "M060"
+      ]
+    },
+    {
+      "id": "M060",
+      "type": "Activity",
+      "color": "#E8731A",
+      "x": 0.955,
+      "y": 0.685,
+      "next": [
+        "M061"
+      ]
+    },
+    {
+      "id": "M061",
+      "type": "Fruit",
+      "color": "#2EA35A",
+      "x": 0.955,
+      "y": 0.65,
+      "next": [
+        "M062"
+      ]
+    },
+    {
+      "id": "M062",
+      "type": "Scripture",
+      "color": "#D7263D",
+      "x": 0.955,
+      "y": 0.615,
+      "next": [
+        "M063"
+      ]
+    },
+    {
+      "id": "M063",
+      "type": "TemptationSidetrack",
+      "color": "#7B4BA8",
+      "x": 0.955,
+      "y": 0.58,
+      "next": [
+        "M064"
+      ],
+      "lane": [
+        "T06-1",
+        "P01-01",
+        "P01-02",
+        "P01-03",
+        "P01-04",
+        "P01-05",
+        "P01-06",
+        "P01-07",
+        "P01-08",
+        "P01-09",
+        "P01-10",
+        "P01-11",
+        "P01-12",
+        "P01-13",
+        "P01-14",
+        "P01-15",
+        "P01-16",
+        "P01-17",
+        "P01-18",
+        "P01-19",
+        "P01-20",
+        "P01-21",
+        "P01-22",
+        "P01-23"
+      ]
+    },
+    {
+      "id": "M064",
+      "type": "Activity",
+      "color": "#F08CA0",
+      "x": 0.955,
+      "y": 0.545,
+      "next": [
+        "M065"
+      ]
+    },
+    {
+      "id": "M065",
+      "type": "Fruit",
+      "color": "#1F8FC9",
+      "x": 0.955,
+      "y": 0.51,
+      "next": [
+        "M066"
+      ]
+    },
+    {
+      "id": "M066",
+      "type": "TemptationSidetrack",
+      "color": "#7B4BA8",
+      "x": 0.955,
+      "y": 0.47,
+      "next": [
+        "M067"
+      ],
+      "lane": [
+        "T07-1",
+        "T07-2",
+        "T07-3",
+        "P01-01",
+        "P01-02",
+        "P01-03",
+        "P01-04",
+        "P01-05",
+        "P01-06",
+        "P01-07",
+        "P01-08",
+        "P01-09",
+        "P01-10",
+        "P01-11",
+        "P01-12",
+        "P01-13",
+        "P01-14",
+        "P01-15",
+        "P01-16",
+        "P01-17",
+        "P01-18",
+        "P01-19",
+        "P01-20",
+        "P01-21",
+        "P01-22",
+        "P01-23"
+      ]
+    },
+    {
+      "id": "M067",
+      "type": "Activity",
+      "color": "#E8731A",
+      "x": 0.955,
+      "y": 0.435,
+      "next": [
+        "M068"
+      ]
+    },
+    {
+      "id": "M068",
+      "type": "Activity",
+      "color": "#2EA35A",
+      "x": 0.955,
+      "y": 0.4,
+      "next": [
+        "M069"
+      ]
+    },
+    {
+      "id": "M069",
+      "type": "Fruit",
+      "color": "#D7263D",
+      "x": 0.955,
+      "y": 0.365,
+      "next": [
+        "M070"
+      ]
+    },
+    {
+      "id": "M070",
+      "type": "Scripture",
+      "color": "#F08CA0",
+      "x": 0.955,
+      "y": 0.33,
+      "next": [
+        "M071"
+      ]
+    },
+    {
+      "id": "M071",
+      "type": "Activity",
+      "color": "#1F8FC9",
+      "x": 0.955,
+      "y": 0.295,
+      "next": [
+        "M072"
+      ]
+    },
+    {
+      "id": "M072",
+      "type": "Fruit",
+      "color": "#E8731A",
+      "x": 0.955,
+      "y": 0.26,
+      "next": [
+        "M073"
+      ]
+    },
+    {
+      "id": "M073",
+      "type": "Activity",
+      "color": "#2EA35A",
+      "x": 0.955,
+      "y": 0.225,
+      "next": [
+        "M074"
+      ]
+    },
+    {
+      "id": "M074",
+      "type": "TemptationSidetrack",
+      "color": "#F08CA0",
+      "x": 0.95,
+      "y": 0.19,
+      "next": [
+        "M075"
+      ],
+      "lane": [
+        "T08-1",
+        "T08-2",
+        "T08-3",
+        "T08-4",
+        "T08-5",
+        "T08-6",
+        "T08-7",
+        "T08-8",
+        "T08-9"
+      ]
+    },
+    {
+      "id": "M075",
+      "type": "Crown",
+      "crown": "Incorruption",
+      "color": "#D7263D",
+      "x": 0.955,
+      "y": 0.155,
+      "next": [
+        "M076"
+      ]
+    },
+    {
+      "id": "M076",
+      "type": "Verse",
+      "label": "O death, where is thy sting? O grave, where is thy victory? 1 Cor 15:55",
+      "color": "#F4E27A",
+      "x": 0.91,
+      "y": 0.08,
+      "next": [
+        "M077"
+      ]
+    },
+    {
+      "id": "M077",
+      "type": "Activity",
+      "color": "#F08CA0",
+      "x": 0.815,
+      "y": 0.045,
+      "next": [
+        "M078"
+      ]
+    },
+    {
+      "id": "M078",
+      "type": "Fruit",
+      "color": "#1F8FC9",
+      "x": 0.775,
+      "y": 0.045,
+      "next": [
+        "M079"
+      ]
+    },
+    {
+      "id": "M079",
+      "type": "Scripture",
+      "color": "#E8731A",
+      "x": 0.735,
+      "y": 0.045,
+      "next": [
+        "M080"
+      ]
+    },
+    {
+      "id": "M080",
+      "type": "Activity",
+      "color": "#2EA35A",
+      "x": 0.695,
+      "y": 0.045,
+      "next": [
+        "M081"
+      ]
+    },
+    {
+      "id": "M081",
+      "type": "Fruit",
+      "color": "#D7263D",
+      "x": 0.655,
+      "y": 0.045,
+      "next": [
+        "M082"
+      ]
+    },
+    {
+      "id": "M082",
+      "type": "TemptationSidetrack",
+      "color": "#E8731A",
+      "x": 0.615,
+      "y": 0.045,
+      "next": [
+        "M083"
+      ],
+      "lane": [
+        "T09-1",
+        "T09-2",
+        "T09-3",
+        "T09-4",
+        "T09-5",
+        "T09-6"
+      ]
+    },
+    {
+      "id": "M083",
+      "type": "Activity",
+      "color": "#F08CA0",
+      "x": 0.575,
+      "y": 0.045,
+      "next": [
+        "M084"
+      ]
+    },
+    {
+      "id": "M084",
+      "type": "PromotedToGlory",
+      "label": "Promoted to Glory: go to Graveyard before continuing to Heaven's Gates",
+      "color": "#F4E27A",
+      "x": 0.52,
+      "y": 0.07,
+      "next": [
+        "M085"
+      ]
+    },
+    {
+      "id": "M085",
+      "type": "Picture",
+      "label": "Graveyard (Picture #2)",
+      "color": "#C9A227",
+      "x": 0.86,
+      "y": 0.33,
+      "next": [
+        "M086"
+      ]
+    },
+    {
+      "id": "M086",
+      "type": "Blank",
+      "label": "Extra space after Promoted to Glory",
+      "color": "#1F8FC9",
+      "x": 0.47,
+      "y": 0.11,
+      "next": [
+        "M087"
+      ]
+    },
+    {
+      "id": "M087",
+      "type": "Gates",
+      "label": "Gates of the Heavenly City",
+      "color": "#F4E27A",
+      "x": 0.42,
+      "y": 0.11,
+      "next": [
+        "M088"
+      ]
+    },
+    {
+      "id": "M088",
+      "type": "Heaven",
+      "label": "Heaven",
+      "color": "#C9A227",
+      "x": 0.15,
+      "y": 0.12,
+      "next": []
+    },
+    {
+      "id": "T01-1",
+      "type": "SidetrackLane",
+      "color": "#E8731A",
+      "x": 0.415,
+      "y": 0.75,
+      "next": []
+    },
+    {
+      "id": "T01-2",
+      "type": "SidetrackLane",
+      "color": "#E8731A",
+      "x": 0.37,
+      "y": 0.725,
+      "next": []
+    },
+    {
+      "id": "T01-3",
+      "type": "SidetrackLane",
+      "color": "#E8731A",
+      "x": 0.33,
+      "y": 0.725,
+      "next": []
+    },
+    {
+      "id": "T01-4",
+      "type": "InstantEscape",
+      "color": "#E8731A",
+      "x": 0.315,
+      "y": 0.69,
+      "next": []
+    },
+    {
+      "id": "T01-5",
+      "type": "SidetrackLane",
+      "color": "#E8731A",
+      "x": 0.35,
+      "y": 0.67,
+      "next": []
+    },
+    {
+      "id": "T01-6",
+      "type": "SidetrackLane",
+      "color": "#E8731A",
+      "x": 0.4,
+      "y": 0.67,
+      "next": []
+    },
+    {
+      "id": "T02-1",
+      "type": "SidetrackLane",
+      "color": "#2EA35A",
+      "x": 0.28,
+      "y": 0.57,
+      "next": []
+    },
+    {
+      "id": "T02-2",
+      "type": "SidetrackLane",
+      "color": "#2EA35A",
+      "x": 0.31,
+      "y": 0.6,
+      "next": []
+    },
+    {
+      "id": "T02-3",
+      "type": "SidetrackLane",
+      "color": "#2EA35A",
+      "x": 0.36,
+      "y": 0.62,
+      "next": []
+    },
+    {
+      "id": "T02-4",
+      "type": "SidetrackLane",
+      "color": "#2EA35A",
+      "x": 0.4,
+      "y": 0.62,
+      "next": []
+    },
+    {
+      "id": "T02-5",
+      "type": "InstantEscape",
+      "color": "#2EA35A",
+      "x": 0.45,
+      "y": 0.625,
+      "next": []
+    },
+    {
+      "id": "T02-6",
+      "type": "SidetrackLane",
+      "color": "#2EA35A",
+      "x": 0.465,
+      "y": 0.665,
+      "next": []
+    },
+    {
+      "id": "T02-7",
+      "type": "SidetrackLane",
+      "color": "#2EA35A",
+      "x": 0.465,
+      "y": 0.7,
+      "next": []
+    },
+    {
+      "id": "T03-1",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.35,
+      "y": 0.3,
+      "next": []
+    },
+    {
+      "id": "T03-2",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.31,
+      "y": 0.335,
+      "next": []
+    },
+    {
+      "id": "T03-3",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.27,
+      "y": 0.34,
+      "next": []
+    },
+    {
+      "id": "T03-4",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.23,
+      "y": 0.34,
+      "next": []
+    },
+    {
+      "id": "T03-5",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.215,
+      "y": 0.342,
+      "next": []
+    },
+    {
+      "id": "T03-6",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.215,
+      "y": 0.38,
+      "next": []
+    },
+    {
+      "id": "T03-7",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.215,
+      "y": 0.415,
+      "next": []
+    },
+    {
+      "id": "T03-8",
+      "type": "InstantEscape",
+      "color": "#7B4BA8",
+      "x": 0.22,
+      "y": 0.455,
+      "next": []
+    },
+    {
+      "id": "T03-9",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.24,
+      "y": 0.465,
+      "next": []
+    },
+    {
+      "id": "T03-10",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.28,
+      "y": 0.465,
+      "next": []
+    },
+    {
+      "id": "T03-11",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.32,
+      "y": 0.465,
+      "next": []
+    },
+    {
+      "id": "T03-12",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.36,
+      "y": 0.465,
+      "next": []
+    },
+    {
+      "id": "T03-13",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.4,
+      "y": 0.465,
+      "next": []
+    },
+    {
+      "id": "T03-14",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.44,
+      "y": 0.465,
+      "next": []
+    },
+    {
+      "id": "T03-15",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.475,
+      "y": 0.455,
+      "next": []
+    },
+    {
+      "id": "T03-16",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.475,
+      "y": 0.42,
+      "next": []
+    },
+    {
+      "id": "T03-17",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.475,
+      "y": 0.385,
+      "next": []
+    },
+    {
+      "id": "T04-1",
+      "type": "SidetrackLane",
+      "color": "#D7263D",
+      "x": 0.585,
+      "y": 0.475,
+      "next": []
+    },
+    {
+      "id": "T04-2",
+      "type": "SidetrackLane",
+      "color": "#D7263D",
+      "x": 0.54,
+      "y": 0.45,
+      "next": []
+    },
+    {
+      "id": "T04-3",
+      "type": "SidetrackLane",
+      "color": "#D7263D",
+      "x": 0.54,
+      "y": 0.41,
+      "next": []
+    },
+    {
+      "id": "T04-4",
+      "type": "SidetrackLane",
+      "color": "#D7263D",
+      "x": 0.54,
+      "y": 0.37,
+      "next": []
+    },
+    {
+      "id": "T04-5",
+      "type": "SidetrackLane",
+      "color": "#D7263D",
+      "x": 0.55,
+      "y": 0.335,
+      "next": []
+    },
+    {
+      "id": "T04-6",
+      "type": "SidetrackLane",
+      "color": "#D7263D",
+      "x": 0.5,
+      "y": 0.335,
+      "next": []
+    },
+    {
+      "id": "T04-7",
+      "type": "SidetrackLane",
+      "color": "#D7263D",
+      "x": 0.46,
+      "y": 0.335,
+      "next": []
+    },
+    {
+      "id": "T04-8",
+      "type": "SidetrackLane",
+      "color": "#D7263D",
+      "x": 0.42,
+      "y": 0.345,
+      "next": []
+    },
+    {
+      "id": "T04-9",
+      "type": "InstantEscape",
+      "color": "#D7263D",
+      "x": 0.412,
+      "y": 0.39,
+      "next": []
+    },
+    {
+      "id": "T04-10",
+      "type": "SidetrackLane",
+      "color": "#D7263D",
+      "x": 0.366,
+      "y": 0.403,
+      "next": []
+    },
+    {
+      "id": "T04-11",
+      "type": "SidetrackLane",
+      "color": "#D7263D",
+      "x": 0.322,
+      "y": 0.403,
+      "next": []
+    },
+    {
+      "id": "T04-12",
+      "type": "SidetrackLane",
+      "color": "#D7263D",
+      "x": 0.287,
+      "y": 0.403,
+      "next": []
+    },
+    {
+      "id": "T05-1",
+      "type": "SidetrackLane",
+      "color": "#1F8FC9",
+      "x": 0.785,
+      "y": 0.75,
+      "next": []
+    },
+    {
+      "id": "T05-2",
+      "type": "SidetrackLane",
+      "color": "#1F8FC9",
+      "x": 0.745,
+      "y": 0.725,
+      "next": []
+    },
+    {
+      "id": "T05-3",
+      "type": "SidetrackLane",
+      "color": "#1F8FC9",
+      "x": 0.71,
+      "y": 0.69,
+      "next": []
+    },
+    {
+      "id": "T05-4",
+      "type": "SidetrackLane",
+      "color": "#1F8FC9",
+      "x": 0.71,
+      "y": 0.65,
+      "next": []
+    },
+    {
+      "id": "T05-5",
+      "type": "SidetrackLane",
+      "color": "#1F8FC9",
+      "x": 0.71,
+      "y": 0.61,
+      "next": []
+    },
+    {
+      "id": "T05-6",
+      "type": "InstantEscape",
+      "color": "#1F8FC9",
+      "x": 0.71,
+      "y": 0.565,
+      "next": []
+    },
+    {
+      "id": "T06-1",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.9,
+      "y": 0.575,
+      "next": []
+    },
+    {
+      "id": "T07-1",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.9,
+      "y": 0.465,
+      "next": []
+    },
+    {
+      "id": "T07-2",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.855,
+      "y": 0.49,
+      "next": []
+    },
+    {
+      "id": "T07-3",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.845,
+      "y": 0.53,
+      "next": []
+    },
+    {
+      "id": "T08-1",
+      "type": "SidetrackLane",
+      "color": "#F08CA0",
+      "x": 0.9,
+      "y": 0.185,
+      "next": []
+    },
+    {
+      "id": "T08-2",
+      "type": "SidetrackLane",
+      "color": "#F08CA0",
+      "x": 0.86,
+      "y": 0.185,
+      "next": []
+    },
+    {
+      "id": "T08-3",
+      "type": "SidetrackLane",
+      "color": "#F08CA0",
+      "x": 0.83,
+      "y": 0.19,
+      "next": []
+    },
+    {
+      "id": "T08-4",
+      "type": "SidetrackLane",
+      "color": "#F08CA0",
+      "x": 0.8,
+      "y": 0.21,
+      "next": []
+    },
+    {
+      "id": "T08-5",
+      "type": "InstantEscape",
+      "color": "#F08CA0",
+      "x": 0.78,
+      "y": 0.255,
+      "next": []
+    },
+    {
+      "id": "T08-6",
+      "type": "SidetrackLane",
+      "color": "#F08CA0",
+      "x": 0.78,
+      "y": 0.3,
+      "next": []
+    },
+    {
+      "id": "T08-7",
+      "type": "SidetrackLane",
+      "color": "#F08CA0",
+      "x": 0.78,
+      "y": 0.335,
+      "next": []
+    },
+    {
+      "id": "T08-8",
+      "type": "SidetrackLane",
+      "color": "#F08CA0",
+      "x": 0.78,
+      "y": 0.37,
+      "next": []
+    },
+    {
+      "id": "T08-9",
+      "type": "InstantEscape",
+      "color": "#F08CA0",
+      "x": 0.78,
+      "y": 0.41,
+      "next": []
+    },
+    {
+      "id": "T09-1",
+      "type": "SidetrackLane",
+      "color": "#E8731A",
+      "x": 0.625,
+      "y": 0.105,
+      "next": []
+    },
+    {
+      "id": "T09-2",
+      "type": "SidetrackLane",
+      "color": "#E8731A",
+      "x": 0.66,
+      "y": 0.125,
+      "next": []
+    },
+    {
+      "id": "T09-3",
+      "type": "SidetrackLane",
+      "color": "#E8731A",
+      "x": 0.7,
+      "y": 0.125,
+      "next": []
+    },
+    {
+      "id": "T09-4",
+      "type": "SidetrackLane",
+      "color": "#E8731A",
+      "x": 0.74,
+      "y": 0.125,
+      "next": []
+    },
+    {
+      "id": "T09-5",
+      "type": "InstantEscape",
+      "color": "#E8731A",
+      "x": 0.78,
+      "y": 0.125,
+      "next": []
+    },
+    {
+      "id": "T09-6",
+      "type": "SidetrackLane",
+      "color": "#E8731A",
+      "x": 0.82,
+      "y": 0.125,
+      "next": []
+    },
+    {
+      "id": "P01-01",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.85,
+      "y": 0.585,
+      "next": []
+    },
+    {
+      "id": "P01-02",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.84,
+      "y": 0.625,
+      "next": []
+    },
+    {
+      "id": "P01-03",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.84,
+      "y": 0.66,
+      "next": []
+    },
+    {
+      "id": "P01-04",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.8,
+      "y": 0.665,
+      "next": []
+    },
+    {
+      "id": "P01-05",
+      "type": "InstantEscape",
+      "color": "#7B4BA8",
+      "x": 0.765,
+      "y": 0.66,
+      "next": []
+    },
+    {
+      "id": "P01-06",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.765,
+      "y": 0.62,
+      "next": []
+    },
+    {
+      "id": "P01-07",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.765,
+      "y": 0.58,
+      "next": []
+    },
+    {
+      "id": "P01-08",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.765,
+      "y": 0.54,
+      "next": []
+    },
+    {
+      "id": "P01-09",
+      "type": "InstantEscape",
+      "color": "#7B4BA8",
+      "x": 0.765,
+      "y": 0.495,
+      "next": []
+    },
+    {
+      "id": "P01-10",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.74,
+      "y": 0.465,
+      "next": []
+    },
+    {
+      "id": "P01-11",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.715,
+      "y": 0.44,
+      "next": []
+    },
+    {
+      "id": "P01-12",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.715,
+      "y": 0.4,
+      "next": []
+    },
+    {
+      "id": "P01-13",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.715,
+      "y": 0.36,
+      "next": []
+    },
+    {
+      "id": "P01-14",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.715,
+      "y": 0.32,
+      "next": []
+    },
+    {
+      "id": "P01-15",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.715,
+      "y": 0.28,
+      "next": []
+    },
+    {
+      "id": "P01-16",
+      "type": "InstantEscape",
+      "color": "#7B4BA8",
+      "x": 0.715,
+      "y": 0.245,
+      "next": []
+    },
+    {
+      "id": "P01-17",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.715,
+      "y": 0.205,
+      "next": []
+    },
+    {
+      "id": "P01-18",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.68,
+      "y": 0.185,
+      "next": []
+    },
+    {
+      "id": "P01-19",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.64,
+      "y": 0.185,
+      "next": []
+    },
+    {
+      "id": "P01-20",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.6,
+      "y": 0.185,
+      "next": []
+    },
+    {
+      "id": "P01-21",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.56,
+      "y": 0.185,
+      "next": []
+    },
+    {
+      "id": "P01-22",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.52,
+      "y": 0.185,
+      "next": []
+    },
+    {
+      "id": "P01-23",
+      "type": "SidetrackLane",
+      "color": "#7B4BA8",
+      "x": 0.48,
+      "y": 0.185,
+      "next": []
+    }
+  ]
+}

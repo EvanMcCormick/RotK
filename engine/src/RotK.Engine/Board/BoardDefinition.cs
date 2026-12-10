@@ -34,6 +34,8 @@ namespace RotK.Engine.Board
     public sealed class BoardMeta
     {
         public string? Image { get; set; }
+        /// <summary>How and when the board was mapped.</summary>
+        public string? Source { get; set; }
         public Dictionary<string, int> ExpectedCounts { get; set; } = new Dictionary<string, int>();
         public List<string> CountNotes { get; set; } = new List<string>();
     }
