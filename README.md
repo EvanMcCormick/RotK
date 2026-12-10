@@ -29,8 +29,22 @@ Build the engine first; the build copies `RotK.Engine.dll` and the `data/` JSON 
 dotnet build engine/RotK.sln
 ```
 
-Then open `game/` with Unity 6000.7.0f1.
+Then open `game/` with Unity 6000.7.0f1 and play `Assets/_Project/Scenes/Main.unity`. The scene holds only a camera, a light and the `App` object; everything else (board, tokens, interface) is built from code in `Assets/_Project/Scripts/`. The menu item **RotK > Rebuild Main Scene** regenerates it.
+
+## Building the players
+
+```powershell
+& "D:\Unity Hub\editor\6000.7.0f1\Editor\Unity.exe" -batchmode -quit -projectPath game -executeMethod RotKBuild.BuildWindows -logFile build.log
+```
+
+This writes `dist/windows/RotK.exe`. `RotKBuild.BuildAndroid` (with `-buildTarget Android`) writes `dist/RotK-Christmas.apk`. `dist/` isn't committed.
+
+To check a build without the editor, run it with `-rotk-shots <folder>`. It saves screenshots of the menus and of a pass-and-play game between autopiloted players, then quits.
+
+## 3D models
+
+`art/blender/pieces.blend` holds the pawn and the die. They're exported as FBX to `game/Assets/_Project/Resources/Models/`.
 
 ## Status
 
-The Christmas 2026 prototype is in progress: local pass-and-play and play against bots. See `docs/plans/2026-12-10-christmas-prototype.md`.
+The Christmas 2026 prototype is playable on Windows. It has pass-and-play for 2–6 players, computer players (normal and easy), the original board photo and the handwritten card scans. See `docs/plans/2026-12-10-christmas-prototype.md`. The rules that the original material leaves unclear use temporary answers drawn from the KJV, listed in `docs/rules/RULES.md` (G1–G13) and `docs/family/README-family.txt`.
