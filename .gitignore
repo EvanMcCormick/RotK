@@ -11,6 +11,7 @@
 /game/*.slnx
 /game/.vs/
 /game/.idea/
+/game/.vscode/
 *.pidb.meta
 *.pdb.meta
 *.mdb.meta
