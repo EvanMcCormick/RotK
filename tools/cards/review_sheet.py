@@ -13,7 +13,7 @@ BOLD = Font(name="Arial", size=10, bold=True)
 HEAD_FILL = PatternFill("solid", fgColor="DDDDDD")
 INPUT_FILL = PatternFill("solid", fgColor="FFFF00")
 FLAG_FILL = PatternFill("solid", fgColor="FCE4D6")
-ART = "game/Assets/_Project/Art/Cards/Original/"
+ART = "game/Assets/_Project/Resources/Cards/"
 
 
 def effects(c):

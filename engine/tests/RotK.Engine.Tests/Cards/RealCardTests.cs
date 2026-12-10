@@ -11,7 +11,7 @@ namespace RotK.Engine.Tests.Cards
         static string Read(string name) => File.ReadAllText(RepoPaths.Data("cards", name));
         static CardSet Load() => CardLoader.FromJson(Read("activity.json"), Read("scripture.json"), Read("fruit.json"), Read("crowns.json"));
 
-        static string ArtRoot => Path.Combine(RepoPaths.Root, "game", "Assets", "_Project", "Art", "Cards", "Original");
+        static string ArtRoot => Path.Combine(RepoPaths.Root, "game", "Assets", "_Project", "Resources", "Cards");
 
         [Fact]
         public void ActivityDeckHas79CardsOrExplainsWhy()
