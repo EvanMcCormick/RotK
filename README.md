@@ -21,6 +21,16 @@ Rev. David A. Wagner of Fountain Family Games in Windsor, Ontario created *Rewar
 dotnet test engine/RotK.sln
 ```
 
+## Opening the Unity project
+
+Build the engine first; the build copies `RotK.Engine.dll` and the `data/` JSON into `game/Assets/_Project/`. Those copies are generated, so they aren't committed.
+
+```powershell
+dotnet build engine/RotK.sln
+```
+
+Then open `game/` with Unity 6000.7.0f1.
+
 ## Status
 
 The Christmas 2026 prototype is in progress: local pass-and-play and play against bots. See `docs/plans/2026-12-10-christmas-prototype.md`.
