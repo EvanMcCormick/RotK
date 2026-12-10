@@ -74,8 +74,8 @@ namespace RotK.Engine.Cards
         public string Code { get; set; } = "";
         public FruitType Fruit { get; set; }
         public string Text { get; set; } = "";
-        /// <summary>Title of the activity card this fruit cancels (e.g. "Hate").</summary>
-        public string Cancels { get; set; } = "";
+        /// <summary>Titles of the activity cards this fruit cancels (e.g. "Hate"), as written on the card.</summary>
+        public List<string> Cancels { get; set; } = new List<string>();
         public string RealFruit { get; set; } = "";
     }
 

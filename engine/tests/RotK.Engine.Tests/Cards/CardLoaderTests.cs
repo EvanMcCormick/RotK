@@ -25,7 +25,7 @@ namespace RotK.Engine.Tests.Cards
 
         const string Fruit = @"{ ""deck"": ""fruit"", ""cards"": [
     { ""id"": ""F1A"", ""image"": ""fruit/fruit_001.jpg"", ""code"": ""1A"", ""fruit"": ""Love"",
-      ""text"": ""But the fruit of the Spirit is love..."", ""cancels"": ""Hate"", ""realFruit"": ""Apple"" } ] }";
+      ""text"": ""But the fruit of the Spirit is love..."", ""cancels"": [ ""Hate"" ], ""realFruit"": ""Apple"" } ] }";
 
         const string Crowns = @"{ ""deck"": ""crowns"", ""cards"": [
     { ""id"": ""C-Life"", ""image"": ""crown/crown_001.jpg"", ""crown"": ""Life"", ""stars"": 100,
@@ -39,6 +39,7 @@ namespace RotK.Engine.Tests.Cards
             Assert.Single(set.Activity.SkippedPages);
             Assert.Equal("Psalm 119:11", set.Scripture.Cards[0].Reference);
             Assert.Equal(FruitType.Love, set.Fruit.Cards[0].Fruit);
+            Assert.Equal(new[] { "Hate" }, set.Fruit.Cards[0].Cancels);
             Assert.Equal(CrownType.Life, set.Crowns.Cards[0].Crown);
         }
 

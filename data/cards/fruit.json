@@ -1,0 +1,883 @@
+{
+  "deck": "fruit",
+  "cards": [
+    {
+      "id": "F1A",
+      "image": "fruit/fruit_001.jpg",
+      "page": 1,
+      "number": "1A",
+      "code": "1A",
+      "fruit": "Love",
+      "text": "But the fruit of the Spirit is love...",
+      "cancels": [
+        "Hate"
+      ],
+      "realFruit": "Apple",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F1B",
+      "image": "fruit/fruit_002.jpg",
+      "page": 2,
+      "number": "1B",
+      "code": "1B",
+      "fruit": "Love",
+      "text": "But the fruit of the Spirit is love...",
+      "cancels": [
+        "Hate"
+      ],
+      "realFruit": "Apple",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F1C",
+      "image": "fruit/fruit_003.jpg",
+      "page": 3,
+      "number": "1C",
+      "code": "1C",
+      "fruit": "Love",
+      "text": "But the fruit of the Spirit is love...",
+      "cancels": [
+        "Hate"
+      ],
+      "realFruit": "Apple",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F1D",
+      "image": "fruit/fruit_004.jpg",
+      "page": 4,
+      "number": "1D",
+      "code": "1D",
+      "fruit": "Love",
+      "text": "But the fruit of the Spirit is love...",
+      "cancels": [
+        "Hate"
+      ],
+      "realFruit": "Apple",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F1E",
+      "image": "fruit/fruit_005.jpg",
+      "page": 5,
+      "number": "1E",
+      "code": "1E",
+      "fruit": "Love",
+      "text": "But the fruit of the Spirit is love...",
+      "cancels": [
+        "Hate"
+      ],
+      "realFruit": "Apple",
+      "edited": false,
+      "uncertain": false,
+      "note": "'BAD' appears erased/faded rather than struck through; dropped."
+    },
+    {
+      "id": "F1F",
+      "image": "fruit/fruit_006.jpg",
+      "page": 6,
+      "number": "1F",
+      "code": "1F",
+      "fruit": "Love",
+      "text": "But the fruit of the Spirit is love...",
+      "cancels": [
+        "Hate"
+      ],
+      "realFruit": "Apple",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F2A",
+      "image": "fruit/fruit_007.jpg",
+      "page": 7,
+      "number": "2A",
+      "code": "2A",
+      "fruit": "Joy",
+      "text": "But the fruit of the Spirit is joy...",
+      "cancels": [
+        "Sadness"
+      ],
+      "realFruit": "Orange",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F2B",
+      "image": "fruit/fruit_008.jpg",
+      "page": 8,
+      "number": "2B",
+      "code": "2B",
+      "fruit": "Joy",
+      "text": "But the fruit of the Spirit is joy...",
+      "cancels": [
+        "Sadness"
+      ],
+      "realFruit": "Orange",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F2C",
+      "image": "fruit/fruit_009.jpg",
+      "page": 9,
+      "number": "2C",
+      "code": "2C",
+      "fruit": "Joy",
+      "text": "But the fruit of the Spirit is joy...",
+      "cancels": [
+        "Sadness"
+      ],
+      "realFruit": "Orange",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F2D",
+      "image": "fruit/fruit_010.jpg",
+      "page": 10,
+      "number": "2D",
+      "code": "2D",
+      "fruit": "Joy",
+      "text": "But the fruit of the Spirit is joy...",
+      "cancels": [
+        "Sadness"
+      ],
+      "realFruit": "Orange",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F2E",
+      "image": "fruit/fruit_011.jpg",
+      "page": 11,
+      "number": "2E",
+      "code": "2E",
+      "fruit": "Joy",
+      "text": "But the fruit of the Spirit is joy...",
+      "cancels": [
+        "Sadness"
+      ],
+      "realFruit": "Orange",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F2F",
+      "image": "fruit/fruit_012.jpg",
+      "page": 12,
+      "number": "2F",
+      "code": "2F",
+      "fruit": "Joy",
+      "text": "But the fruit of the Spirit is joy...",
+      "cancels": [
+        "Sadness"
+      ],
+      "realFruit": "Orange",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F3A",
+      "image": "fruit/fruit_013.jpg",
+      "page": 13,
+      "number": "3A",
+      "code": "3A",
+      "fruit": "Peace",
+      "text": "But the fruit of the Spirit is peace...",
+      "cancels": [
+        "Worry"
+      ],
+      "realFruit": "Peach",
+      "edited": false,
+      "uncertain": false,
+      "note": "No dash before 'Worry'; 'bad' crossed out."
+    },
+    {
+      "id": "F3B",
+      "image": "fruit/fruit_014.jpg",
+      "page": 14,
+      "number": "3B",
+      "code": "3B",
+      "fruit": "Peace",
+      "text": "But the fruit of the Spirit is peace...",
+      "cancels": [
+        "Worry"
+      ],
+      "realFruit": "Peach",
+      "edited": true,
+      "uncertain": false,
+      "note": "Original cancelled word blacked out and replaced with 'Worry' written below; 'BAD' faded/erased."
+    },
+    {
+      "id": "F3C",
+      "image": "fruit/fruit_015.jpg",
+      "page": 15,
+      "number": "3C",
+      "code": "3C",
+      "fruit": "Peace",
+      "text": "But the fruit of the Spirit is peace...",
+      "cancels": [
+        "Worry"
+      ],
+      "realFruit": "Peach",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F3D",
+      "image": "fruit/fruit_016.jpg",
+      "page": 16,
+      "number": "3D",
+      "code": "3D",
+      "fruit": "Peace",
+      "text": "But the fruit of the Spirit is peace...",
+      "cancels": [
+        "Worry"
+      ],
+      "realFruit": "Peach",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F3E",
+      "image": "fruit/fruit_017.jpg",
+      "page": 17,
+      "number": "3E",
+      "code": "3E",
+      "fruit": "Peace",
+      "text": "But the fruit of the Spirit is peace...",
+      "cancels": [
+        "Worry"
+      ],
+      "realFruit": "Peach",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F3F",
+      "image": "fruit/fruit_018.jpg",
+      "page": 18,
+      "number": "3F",
+      "code": "3F",
+      "fruit": "Peace",
+      "text": "But the fruit of the Spirit is peace...",
+      "cancels": [
+        "Worry"
+      ],
+      "realFruit": "Peach",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F4A",
+      "image": "fruit/fruit_019.jpg",
+      "page": 19,
+      "number": "4A",
+      "code": "4A",
+      "fruit": "Longsuffering",
+      "text": "But the fruit of the Spirit is longsuffering...",
+      "cancels": [
+        "Impatient"
+      ],
+      "realFruit": "Strawberry",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F4B",
+      "image": "fruit/fruit_020.jpg",
+      "page": 20,
+      "number": "4B",
+      "code": "4B",
+      "fruit": "Longsuffering",
+      "text": "But the fruit of the Spirit is longsuffering...",
+      "cancels": [
+        "Impatient"
+      ],
+      "realFruit": "Strawberry",
+      "edited": true,
+      "uncertain": false,
+      "note": "A character between '4' and the letter is blacked out in the code."
+    },
+    {
+      "id": "F4C",
+      "image": "fruit/fruit_021.jpg",
+      "page": 21,
+      "number": "4C",
+      "code": "4C",
+      "fruit": "Longsuffering",
+      "text": "But the fruit of the Spirit is longsuffering...",
+      "cancels": [
+        "Impatient"
+      ],
+      "realFruit": "Strawberry",
+      "edited": true,
+      "uncertain": false,
+      "note": "A character between '4' and the letter is blacked out in the code."
+    },
+    {
+      "id": "F4D",
+      "image": "fruit/fruit_022.jpg",
+      "page": 22,
+      "number": "4D",
+      "code": "4D",
+      "fruit": "Longsuffering",
+      "text": "But the fruit of the Spirit is longsuffering...",
+      "cancels": [
+        "Impatient"
+      ],
+      "realFruit": "Strawberry",
+      "edited": true,
+      "uncertain": false,
+      "note": "A character between '4' and the letter is blacked out in the code."
+    },
+    {
+      "id": "F4E",
+      "image": "fruit/fruit_023.jpg",
+      "page": 23,
+      "number": "4E",
+      "code": "4E",
+      "fruit": "Longsuffering",
+      "text": "But the fruit of the Spirit is longsuffering...",
+      "cancels": [
+        "Impatient"
+      ],
+      "realFruit": "Strawberry",
+      "edited": true,
+      "uncertain": false,
+      "note": "A character between '4' and the letter is blacked out in the code."
+    },
+    {
+      "id": "F4F",
+      "image": "fruit/fruit_024.jpg",
+      "page": 24,
+      "number": "4F",
+      "code": "4F",
+      "fruit": "Longsuffering",
+      "text": "But the fruit of the Spirit is longsuffering...",
+      "cancels": [
+        "Impatient"
+      ],
+      "realFruit": "Strawberry",
+      "edited": true,
+      "uncertain": false,
+      "note": "A character between '4' and the letter is blacked out in the code."
+    },
+    {
+      "id": "F5A",
+      "image": "fruit/fruit_025.jpg",
+      "page": 25,
+      "number": "5A",
+      "code": "5A",
+      "fruit": "Gentleness",
+      "text": "But the fruit of the Spirit is gentleness...",
+      "cancels": [
+        "Vengeance"
+      ],
+      "realFruit": "Bannana",
+      "edited": false,
+      "uncertain": false,
+      "note": "Fruit word spelled 'Bannana' on card."
+    },
+    {
+      "id": "F5B",
+      "image": "fruit/fruit_026.jpg",
+      "page": 26,
+      "number": "5B",
+      "code": "5B",
+      "fruit": "Gentleness",
+      "text": "But the fruit of the Spirit is gentleness...",
+      "cancels": [
+        "Vengeance"
+      ],
+      "realFruit": "Bannana",
+      "edited": false,
+      "uncertain": false,
+      "note": "Fruit word spelled 'Bannana' on card."
+    },
+    {
+      "id": "F5C",
+      "image": "fruit/fruit_027.jpg",
+      "page": 27,
+      "number": "5C",
+      "code": "5C",
+      "fruit": "Gentleness",
+      "text": "But the fruit of the Spirit is gentleness...",
+      "cancels": [
+        "Vengeance"
+      ],
+      "realFruit": "Bannana",
+      "edited": false,
+      "uncertain": false,
+      "note": "Fruit word spelled 'Bannana' on card."
+    },
+    {
+      "id": "F5D",
+      "image": "fruit/fruit_028.jpg",
+      "page": 28,
+      "number": "5D",
+      "code": "5D",
+      "fruit": "Gentleness",
+      "text": "But the fruit of the Spirit is gentleness...",
+      "cancels": [
+        "Vengeance"
+      ],
+      "realFruit": "Bannana",
+      "edited": false,
+      "uncertain": false,
+      "note": "Fruit word spelled 'Bannana' on card."
+    },
+    {
+      "id": "F5E",
+      "image": "fruit/fruit_029.jpg",
+      "page": 29,
+      "number": "5E",
+      "code": "5E",
+      "fruit": "Gentleness",
+      "text": "But the fruit of the Spirit is gentleness",
+      "cancels": [
+        "Vengeance"
+      ],
+      "realFruit": "Bannana",
+      "edited": false,
+      "uncertain": false,
+      "note": "Fruit word spelled 'Bannana' on card. Quote written without ellipsis or closing quote mark."
+    },
+    {
+      "id": "F5F",
+      "image": "fruit/fruit_030.jpg",
+      "page": 30,
+      "number": "5F",
+      "code": "5F",
+      "fruit": "Gentleness",
+      "text": "But the fruit of the Spirit is gentleness...",
+      "cancels": [
+        "Vengeance"
+      ],
+      "realFruit": "Bannana",
+      "edited": false,
+      "uncertain": false,
+      "note": "Fruit word spelled 'Bannana' on card. Ink blot over the second N of 'Bannana' (spelled 'Bannana' on all Gentleness cards)."
+    },
+    {
+      "id": "F6A",
+      "image": "fruit/fruit_031.jpg",
+      "page": 31,
+      "number": "6A",
+      "code": "6A",
+      "fruit": "Goodness",
+      "text": "But the fruit of the Spirit is goodness...",
+      "cancels": [
+        "Sin"
+      ],
+      "realFruit": "Pear",
+      "edited": false,
+      "uncertain": false,
+      "note": "Card reads 'Sin #17' (activity card number 17 written after title)."
+    },
+    {
+      "id": "F6B",
+      "image": "fruit/fruit_032.jpg",
+      "page": 32,
+      "number": "6B",
+      "code": "6B",
+      "fruit": "Goodness",
+      "text": "But the fruit of the Spirit is goodness...",
+      "cancels": [
+        "Sin"
+      ],
+      "realFruit": "Pear",
+      "edited": false,
+      "uncertain": false,
+      "note": "Card reads 'Sin #17' (activity card number 17 written after title)."
+    },
+    {
+      "id": "F6C",
+      "image": "fruit/fruit_033.jpg",
+      "page": 33,
+      "number": "6C",
+      "code": "6C",
+      "fruit": "Goodness",
+      "text": "But the fruit of the Spirit is goodness...",
+      "cancels": [
+        "Sin"
+      ],
+      "realFruit": "Pear",
+      "edited": false,
+      "uncertain": false,
+      "note": "Card reads 'Sin #17' (activity card number 17 written after title)."
+    },
+    {
+      "id": "F6D",
+      "image": "fruit/fruit_034.jpg",
+      "page": 34,
+      "number": "6D",
+      "code": "6D",
+      "fruit": "Goodness",
+      "text": "But the fruit of the Spirit is goodness...",
+      "cancels": [
+        "Sin"
+      ],
+      "realFruit": "Pear",
+      "edited": false,
+      "uncertain": false,
+      "note": "Card reads 'Sin #17' (activity card number 17 written after title)."
+    },
+    {
+      "id": "F6E",
+      "image": "fruit/fruit_035.jpg",
+      "page": 35,
+      "number": "6E",
+      "code": "6E",
+      "fruit": "Goodness",
+      "text": "But the fruit of the Spirit is goodness...",
+      "cancels": [
+        "Sin"
+      ],
+      "realFruit": "Pear",
+      "edited": false,
+      "uncertain": false,
+      "note": "Card reads 'Sin #17' (activity card number 17 written after title)."
+    },
+    {
+      "id": "F6F",
+      "image": "fruit/fruit_036.jpg",
+      "page": 36,
+      "number": "6F",
+      "code": "6F",
+      "fruit": "Goodness",
+      "text": "But the fruit of the Spirit is goodness...",
+      "cancels": [
+        "Sin"
+      ],
+      "realFruit": "Pear",
+      "edited": false,
+      "uncertain": false,
+      "note": "Card reads 'Sin #17' (activity card number 17 written after title)."
+    },
+    {
+      "id": "F7A",
+      "image": "fruit/fruit_037.jpg",
+      "page": 37,
+      "number": "7A",
+      "code": "7A",
+      "fruit": "Faith",
+      "text": "But the fruit of the Spirit is faith...",
+      "cancels": [
+        "Lack of Prayer",
+        "Lack of Bible Reading"
+      ],
+      "realFruit": "Cherries",
+      "edited": true,
+      "uncertain": false,
+      "note": "'Prayer' crossed out in second line and replaced with 'Bible Reading'; 'cards' written (s possibly struck)."
+    },
+    {
+      "id": "F7B",
+      "image": "fruit/fruit_038.jpg",
+      "page": 38,
+      "number": "7B",
+      "code": "7B",
+      "fruit": "Faith",
+      "text": "But the fruit of the Spirit is faith...",
+      "cancels": [
+        "Lack of Prayer",
+        "Lack of Bible Reading"
+      ],
+      "realFruit": "Cherries",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F7C",
+      "image": "fruit/fruit_039.jpg",
+      "page": 39,
+      "number": "7C",
+      "code": "7C",
+      "fruit": "Faith",
+      "text": "But the fruit of the Spirit is faith...",
+      "cancels": [
+        "Lack of Prayer",
+        "Lack of Bible Reading"
+      ],
+      "realFruit": "Cherries",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F7D",
+      "image": "fruit/fruit_040.jpg",
+      "page": 40,
+      "number": "7D",
+      "code": "7D",
+      "fruit": "Faith",
+      "text": "But the fruit of the Spirit is faith...",
+      "cancels": [
+        "Lack of Prayer",
+        "Lack of Bible Reading"
+      ],
+      "realFruit": "Cherries",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F7E",
+      "image": "fruit/fruit_041.jpg",
+      "page": 41,
+      "number": "7E",
+      "code": "7E",
+      "fruit": "Faith",
+      "text": "But the fruit of the Spirit is faith...",
+      "cancels": [
+        "Lack of Prayer",
+        "Lack of Bible Reading"
+      ],
+      "realFruit": "Cherries",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F7F",
+      "image": "fruit/fruit_042.jpg",
+      "page": 42,
+      "number": "7F",
+      "code": "7F",
+      "fruit": "Faith",
+      "text": "But the fruit of the Spirit is faith...",
+      "cancels": [
+        "Lack of Prayer",
+        "Lack of Bible Reading"
+      ],
+      "realFruit": "Cherries",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F8A",
+      "image": "fruit/fruit_043.jpg",
+      "page": 43,
+      "number": "8A",
+      "code": "8A",
+      "fruit": "Meekness",
+      "text": "But the fruit of the Spirit is meekness...",
+      "cancels": [
+        "Greed"
+      ],
+      "realFruit": "Grapes",
+      "edited": true,
+      "uncertain": false,
+      "note": "'Selfishness' crossed out and replaced with 'Greed'."
+    },
+    {
+      "id": "F8B",
+      "image": "fruit/fruit_044.jpg",
+      "page": 44,
+      "number": "8B",
+      "code": "8B",
+      "fruit": "Meekness",
+      "text": "But the fruit of the Spirit is meekness...",
+      "cancels": [
+        "Greed"
+      ],
+      "realFruit": "Grapes",
+      "edited": true,
+      "uncertain": false,
+      "note": "'Selfishness' crossed out and replaced with 'Greed'."
+    },
+    {
+      "id": "F8C",
+      "image": "fruit/fruit_045.jpg",
+      "page": 45,
+      "number": "8C",
+      "code": "8C",
+      "fruit": "Meekness",
+      "text": "But the fruit of the Spirit is meekness...",
+      "cancels": [
+        "Greed"
+      ],
+      "realFruit": "Grapes",
+      "edited": true,
+      "uncertain": false,
+      "note": "'Selfishness' crossed out and replaced with 'Greed'."
+    },
+    {
+      "id": "F8D",
+      "image": "fruit/fruit_046.jpg",
+      "page": 46,
+      "number": "8D",
+      "code": "8D",
+      "fruit": "Meekness",
+      "text": "But the fruit of the Spirit is meekness...",
+      "cancels": [
+        "Greed"
+      ],
+      "realFruit": "Grapes",
+      "edited": true,
+      "uncertain": false,
+      "note": "'Selfishness' crossed out and replaced with 'Greed'."
+    },
+    {
+      "id": "F8E",
+      "image": "fruit/fruit_047.jpg",
+      "page": 47,
+      "number": "8E",
+      "code": "8E",
+      "fruit": "Meekness",
+      "text": "But the fruit of the Spirit is meekness...",
+      "cancels": [
+        "Selfishness"
+      ],
+      "realFruit": "Grapes",
+      "edited": false,
+      "uncertain": false,
+      "note": "Cancels 'Selfishness' (not corrected to 'Greed' as on 8A-8D)."
+    },
+    {
+      "id": "F8F",
+      "image": "fruit/fruit_048.jpg",
+      "page": 48,
+      "number": "8F",
+      "code": "8F",
+      "fruit": "Meekness",
+      "text": "But the fruit of the Spirit is meekness...",
+      "cancels": [
+        "Selfishness"
+      ],
+      "realFruit": "Grapes",
+      "edited": false,
+      "uncertain": false,
+      "note": "Cancels 'Selfishness' (not corrected to 'Greed' as on 8A-8D)."
+    },
+    {
+      "id": "F9A",
+      "image": "fruit/fruit_049.jpg",
+      "page": 49,
+      "number": "9A",
+      "code": "9A",
+      "fruit": "Temperance",
+      "text": "But the fruit of the Spirit is temperance...",
+      "cancels": [
+        "Over Indulgence"
+      ],
+      "realFruit": "Plum",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F9B",
+      "image": "fruit/fruit_050.jpg",
+      "page": 50,
+      "number": "9B",
+      "code": "9B",
+      "fruit": "Temperance",
+      "text": "But the fruit of the Spirit is temperance...",
+      "cancels": [
+        "Over Indulgence"
+      ],
+      "realFruit": "Plum",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F9C",
+      "image": "fruit/fruit_051.jpg",
+      "page": 51,
+      "number": "9C",
+      "code": "9C",
+      "fruit": "Temperance",
+      "text": "But the fruit of the Spirit is temperance...",
+      "cancels": [
+        "Over Indulgence"
+      ],
+      "realFruit": "Plum",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F9D",
+      "image": "fruit/fruit_052.jpg",
+      "page": 52,
+      "number": "9D",
+      "code": "9D",
+      "fruit": "Temperance",
+      "text": "But the fruit of the Spirit is temperance...",
+      "cancels": [
+        "Over Indulgence"
+      ],
+      "realFruit": "Plum",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F9E",
+      "image": "fruit/fruit_053.jpg",
+      "page": 53,
+      "number": "9E",
+      "code": "9E",
+      "fruit": "Temperance",
+      "text": "But the fruit of the Spirit is temperance...",
+      "cancels": [
+        "Over Indulgence"
+      ],
+      "realFruit": "Plum",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    },
+    {
+      "id": "F9F",
+      "image": "fruit/fruit_054.jpg",
+      "page": 54,
+      "number": "9F",
+      "code": "9F",
+      "fruit": "Temperance",
+      "text": "But the fruit of the Spirit is temperance...",
+      "cancels": [
+        "Over Indulgence"
+      ],
+      "realFruit": "Plum",
+      "edited": false,
+      "uncertain": false,
+      "note": ""
+    }
+  ],
+  "skippedPages": [
+    {
+      "page": 55,
+      "image": "fruit/fruit_055.jpg",
+      "reason": "Card back: 'Fruit of the Spirit'."
+    }
+  ],
+  "countNotes": []
+}
