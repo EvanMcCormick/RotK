@@ -5,6 +5,7 @@ using UnityEngine;
 namespace RotK.Game
 {
     /// <summary>Small synthesized sound effects, the music playlist (ROTK1, ROTK2) and the Scripture read-aloud voice.</summary>
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
     public static class Sfx
     {
         public static AudioClip Dice = null!, Step = null!, Chime = null!, Flip = null!, Click = null!;
@@ -95,6 +96,18 @@ namespace RotK.Game
         }
 
         static uint _seed = 12345;
+
+        // Play mode starts without a domain reload in this project, so statics are reset here.
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        static void ResetStatics()
+        {
+            Dice = Step = Chime = Flip = Click = null!;
+            _fx = _music = _voice = null!;
+            _host = null!;
+            _duck = null;
+            _seed = 12345;
+        }
+
         static float Random(int i)
         {
             _seed = _seed * 1664525u + 1013904223u;

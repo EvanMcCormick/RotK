@@ -9,9 +9,18 @@ using UnityEngine.UI;
 namespace RotK.Game
 {
     /// <summary>The app shell: title, setup, how to play, pause and end screens, over the 3D board.</summary>
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
     public sealed class App : MonoBehaviour
     {
         public static App I = null!;
+
+        // Play mode starts without a domain reload in this project, so statics are reset here.
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        static void ResetStatics()
+        {
+            I = null!;
+        }
+
         Canvas _ui = null!;
         BoardView _board = null!;
         CameraRig _cam = null!;

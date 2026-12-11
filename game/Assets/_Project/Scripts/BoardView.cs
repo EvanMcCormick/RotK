@@ -169,12 +169,21 @@ namespace RotK.Game
     }
 
     /// <summary>A cone pawn like the originals. Uses the Blender model in Resources/Models/token when present.</summary>
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
     public sealed class TokenView : MonoBehaviour
     {
         public string SpaceId = "";
         public int Seat;
 
         static Mesh? _cone;
+
+        // Play mode starts without a domain reload in this project, so statics are reset here.
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        static void ResetStatics()
+        {
+            _cone = null;
+        }
+
 
         public static TokenView Create(Transform parent, Color color, int seat)
         {

@@ -8,6 +8,7 @@ using UnityEngine.UI;
 namespace RotK.Game
 {
     /// <summary>Builds uGUI elements from code with one consistent look: deep navy panels, gold accents, warm parchment text.</summary>
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
     public static class UiKit
     {
         public static readonly Color Navy = new Color(0.07f, 0.09f, 0.16f, 0.92f);
@@ -18,6 +19,14 @@ namespace RotK.Game
         public static readonly Color Shade = new Color(0, 0, 0, 0.6f);
 
         static Font? _font;
+
+        // Play mode starts without a domain reload in this project, so statics are reset here.
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        static void ResetStatics()
+        {
+            _font = null;
+        }
+
         public static Font Font => _font ??= Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
 
         public static Canvas Canvas(string name, int order)

@@ -4,6 +4,8 @@ using UnityEditor.PackageManager;
 using UnityEditor.PackageManager.Requests;
 using UnityEngine;
 
+// Editor-only state for a one-off package request; it is not Play-mode state.
+[Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
 public static class Bootstrap
 {
     static AddAndRemoveRequest _request;

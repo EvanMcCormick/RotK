@@ -11,6 +11,7 @@ using UnityEngine;
 namespace RotK.Game
 {
     /// <summary>The board and card data, loaded once from Resources/Data (copied there by the engine build).</summary>
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
     public static class GameData
     {
         static BoardDefinition? _board;
@@ -25,6 +26,16 @@ namespace RotK.Game
             (Resources.Load<TextAsset>(path) ?? throw new FileNotFoundException("Missing Resources/" + path + ".json. Run: dotnet build engine/RotK.sln")).text;
 
         static readonly Dictionary<string, Texture2D> _cardArt = new Dictionary<string, Texture2D>();
+
+        // Play mode starts without a domain reload in this project, so statics are reset here.
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        static void ResetStatics()
+        {
+            _board = null;
+            _cards = null;
+            _cardArt.Clear();
+        }
+
 
         /// <summary>The original scan for a card image path such as "activity/activity_003.jpg".</summary>
         public static Texture2D? CardArt(string image)
@@ -56,6 +67,7 @@ namespace RotK.Game
         public int Children; // only the Children card uses this (D5)
     }
 
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup] // read-only colours and names
     public static class Palette
     {
         /// <summary>The six original token colours.</summary>

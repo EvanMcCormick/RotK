@@ -13,10 +13,19 @@ namespace RotK.Game
     /// Runs one game: plays back engine events as animations, prompts humans, drives bots,
     /// runs the end timer and autosaves. It never decides a rule; the engine does.
     /// </summary>
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
     public sealed class GameController : MonoBehaviour
     {
         /// <summary>Test hook: human seats are played by the Normal bot, with every prompt still shown briefly.</summary>
         public static bool Autopilot;
+
+        // Play mode starts without a domain reload in this project, so statics are reset here.
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        static void ResetStatics()
+        {
+            Autopilot = false;
+        }
+
         static readonly RotK.Engine.Bots.NormalBot Pilot = new RotK.Engine.Bots.NormalBot();
         float _pilotClock;
 

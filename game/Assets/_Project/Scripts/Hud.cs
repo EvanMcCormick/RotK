@@ -12,6 +12,7 @@ using UnityEngine.UI;
 namespace RotK.Game
 {
     /// <summary>The in-game interface: player list, turn banner, roll button, die, hand, toasts, card and decision popups.</summary>
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
     public sealed class Hud : MonoBehaviour
     {
         GameSession _s = null!;
@@ -27,6 +28,14 @@ namespace RotK.Game
         public Action? OnRoll, OnMenu, OnFollow, OnOverview;
         /// <summary>Raised with the popup's name ("Card", "Decision", "Pass") when one opens. Used by the screenshot test.</summary>
         public static Action<string>? ModalOpened;
+
+        // Play mode starts without a domain reload in this project, so statics are reset here.
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        static void ResetStatics()
+        {
+            ModalOpened = null;
+        }
+
 
         public static Hud Create(GameSession s)
         {
