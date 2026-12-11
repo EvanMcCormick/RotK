@@ -15,6 +15,10 @@ Rev. David A. Wagner of Fountain Family Games in Windsor, Ontario created *Rewar
 | `docs/` | The design, plans, numbered rules (`docs/rules/RULES.md`) and review material. |
 | `Reference Material/` | Scans and photos of the original board, rules and cards. |
 
+## Getting started
+
+New to the project? **[CONTRIBUTING.md](CONTRIBUTING.md)** walks through everything step by step: prerequisites, cloning with Git LFS, installing Unity 6000.7.0f1, building the engine, opening the project, and connecting Claude to Unity and Blender.
+
 ## Running the tests
 
 ```powershell
@@ -34,10 +38,10 @@ Then open `game/` with Unity 6000.7.0f1 and play `Assets/_Project/Scenes/Main.un
 ## Building the players
 
 ```powershell
-& "D:\Unity Hub\editor\6000.7.0f1\Editor\Unity.exe" -batchmode -quit -projectPath game -executeMethod RotKBuild.BuildWindows -logFile build.log
+& "C:\Program Files\Unity\Hub\Editor\6000.7.0f1\Editor\Unity.exe" -batchmode -quit -projectPath game -executeMethod RotKBuild.BuildWindows -logFile build.log
 ```
 
-This writes `dist/windows/RotK.exe`. `RotKBuild.BuildAndroid` (with `-buildTarget Android`) writes `dist/RotK-Christmas.apk`. `dist/` isn't committed.
+Use the path where Unity Hub installed 6000.7.0f1 (the default is shown). Close the editor first, since Unity opens a project in only one editor at a time. This writes `dist/windows/RotK.exe`. `RotKBuild.BuildAndroid` (with `-buildTarget Android`) writes `dist/RotK-Christmas.apk`. `dist/` isn't committed.
 
 To check a build without the editor, run it with `-rotk-shots <folder>`. It saves screenshots of the menus and of a pass-and-play game between autopiloted players, then quits.
 
