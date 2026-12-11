@@ -4,12 +4,15 @@ using UnityEngine;
 
 namespace RotK.Game
 {
-    /// <summary>Small synthesized sound effects and the music playlist (ROTK1, ROTK2).</summary>
+    /// <summary>Small synthesized sound effects, the music playlist (ROTK1, ROTK2) and the Scripture read-aloud voice.</summary>
     public static class Sfx
     {
         public static AudioClip Dice = null!, Step = null!, Chime = null!, Flip = null!, Click = null!;
         static AudioSource _fx = null!;
         static AudioSource _music = null!;
+        static AudioSource _voice = null!;
+        static MonoBehaviour _host = null!;
+        static Coroutine? _duck;
 
         public static float MusicVolume
         {
@@ -23,9 +26,50 @@ namespace RotK.Game
             set => PlayerPrefs.SetFloat("fxVolume", Mathf.Clamp01(value));
         }
 
+        /// <summary>Volume of the Scripture read-aloud voice; 0 turns reading off.</summary>
+        public static float VoiceVolume
+        {
+            get => PlayerPrefs.GetFloat("voiceVolume", 1f);
+            set { PlayerPrefs.SetFloat("voiceVolume", Mathf.Clamp01(value)); if (_voice != null) _voice.volume = Mathf.Clamp01(value); }
+        }
+
+        /// <summary>
+        /// Reads a Scripture card aloud (Resources/Audio/Scripture/&lt;id&gt;), ducking the music meanwhile.
+        /// Returns the clip's length in seconds, or 0 when reading is off or there is no clip.
+        /// </summary>
+        public static float Speak(string cardId)
+        {
+            if (_voice == null || VoiceVolume <= 0.001f) return 0f;
+            var clip = Resources.Load<AudioClip>("Audio/Scripture/" + cardId);
+            if (clip == null) return 0f;
+            _voice.Stop();
+            _voice.clip = clip;
+            _voice.volume = VoiceVolume;
+            _voice.Play();
+            Debug.Log($"[RotK] Reading {cardId} aloud ({clip.length:0.0} s)");
+            if (_duck != null) _host.StopCoroutine(_duck);
+            _duck = _host.StartCoroutine(Duck());
+            return clip.length;
+        }
+
+        public static void StopVoice()
+        {
+            if (_voice != null) _voice.Stop();
+        }
+
+        static IEnumerator Duck()
+        {
+            _music.volume = MusicVolume * 0.3f;
+            while (_voice.isPlaying) yield return null;
+            _music.volume = MusicVolume;
+            _duck = null;
+        }
+
         public static void Init(MonoBehaviour host)
         {
+            _host = host;
             _fx = host.gameObject.AddComponent<AudioSource>();
+            _voice = host.gameObject.AddComponent<AudioSource>();
             _music = host.gameObject.AddComponent<AudioSource>();
             _music.volume = MusicVolume;
             const int rate = 44100;

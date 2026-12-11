@@ -59,6 +59,7 @@ namespace RotK.Game
         }
 
         public void SetPaused(bool paused) => _paused = paused;
+        public Hud Hud => _hud;
 
         public void End()
         {
@@ -193,8 +194,8 @@ namespace RotK.Game
             {
                 bool sin = d.DetourKind == DetourKind.PathOfSin;
                 _hud.ShowChoice(sin ? $"{_hud.Who(actor)} is sent down a Path of Sin" : $"{_hud.Who(actor)} has landed on a Temptation Sidetrack",
-                    sin ? "\"Thy word have I hid in mine heart, that I might not sin against thee.\" Psalm 119:11"
-                        : "\"God is faithful... will with the temptation also make a way to escape.\" 1 Corinthians 10:13",
+                    sin ? "\"Thy word have I hid in mine heart, that I might not sin against thee.\"\nPsalm 119:11"
+                        : "\"God is faithful... will with the temptation also make a way to escape.\"\n1\u00A0Corinthians 10:13",
                     null, null, options);
             }
         }
@@ -381,7 +382,11 @@ namespace RotK.Game
                 if (card.Stars > 0 && !Session.Game.State.Players[c.Player].Righteous && card.Effects.All(x => x.Type != EffectType.Rapture))
                     note = "No stars until the Crown of Righteousness is received.";
             }
-            float auto = Session.IsBot(c.Player) || Autopilot ? (c.Deck == "Scripture" ? 4.5f : 2.8f) : -1f;
+            // Scripture is read aloud to everyone (original rules); a computer player's card stays up until the reading ends.
+            float reading = c.Deck == "Scripture" ? Sfx.Speak(c.CardId) : 0f;
+            float auto = Autopilot ? (c.Deck == "Scripture" ? 4.5f : 2.8f)
+                : Session.IsBot(c.Player) ? (c.Deck == "Scripture" ? Mathf.Max(4.5f, reading + 1f) : 2.8f)
+                : -1f;
             _hud.ShowCard(heading, c.Deck, c.CardId, () => done = true, auto, note);
             while (!done) yield return null;
         }

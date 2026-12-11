@@ -45,39 +45,105 @@ namespace RotK.Game
         }
 
         /// <summary>
-        /// Test hook: -rotk-shots DIR captures the menus and a game between computer players, then quits.
-        /// Used to check the build without an editor.
+        /// Test hook: -rotk-shots DIR captures the menus, a pass-and-play game with autopiloted people,
+        /// the popups, pause, save-and-continue and the end screen, then quits. Add -rotk-quick for a short
+        /// run (layout checks at other resolutions). Used to check builds without an editor.
         /// </summary>
         System.Collections.IEnumerator Automation(string dir)
         {
             System.IO.Directory.CreateDirectory(dir);
+            bool quick = Array.IndexOf(Environment.GetCommandLineArgs(), "-rotk-quick") >= 0;
             int n = 0;
+            var seen = new Dictionary<string, int>();
+            string? pending = null;
+            Hud.ModalOpened = kind =>
+            {
+                seen.TryGetValue(kind, out int c);
+                if (c < 2 && pending == null) { seen[kind] = c + 1; pending = kind.ToLowerInvariant(); }
+            };
             System.Collections.IEnumerator Shot(string name)
             {
                 yield return new WaitForEndOfFrame();
                 ScreenCapture.CaptureScreenshot(System.IO.Path.Combine(dir, $"{n++:00}-{name}.png"));
                 yield return null;
             }
+            System.Collections.IEnumerator Play(int shots, float every)
+            {
+                for (int i = 0; i < shots && _game != null; i++)
+                {
+                    for (float t = 0; t < every; t += Time.unscaledDeltaTime)
+                    {
+                        if (pending != null)
+                        {
+                            yield return new WaitForSecondsRealtime(0.4f);
+                            var name = pending;
+                            pending = null;
+                            yield return Shot(name);
+                        }
+                        yield return null;
+                    }
+                    yield return Shot("game");
+                }
+            }
+
             yield return new WaitForSeconds(3f);
             yield return Shot("title");
             ShowSetup();
             yield return new WaitForSeconds(1f);
             yield return Shot("setup");
-            ShowHowTo(ShowTitle);
-            yield return new WaitForSeconds(1f);
-            yield return Shot("howto");
+            if (!quick)
+            {
+                ShowHowTo(ShowTitle);
+                yield return new WaitForSeconds(1f);
+                yield return Shot("howto");
+            }
             // Two people sharing the device and three computer players.
             var seats = DefaultSeats();
             seats[1] = new SeatSetup { Name = "Player 2", Kind = SeatKind.Human, Color = 1, Children = 3 };
             seats.Add(new SeatSetup { Name = BotNames[3], Kind = SeatKind.BotEasy, Color = 4 });
             GameController.Autopilot = true;
             StartGame(seats);
-            Time.timeScale = 3f;
-            for (int i = 0; i < 40 && _game != null; i++)
+            // Give the two people a starting hand so the escape and cancel prompts come up early.
+            var st = _game!.Session.Game.State;
+            var cards = _game.Session.Game.Cards;
+            foreach (int p in new[] { 0, 1 })
             {
-                yield return new WaitForSecondsRealtime(2.5f);
-                yield return Shot("game");
+                for (int k = 0; k < 3; k++) { st.Players[p].Scripture.Add(st.ScriptureDeck[0]); st.ScriptureDeck.RemoveAt(0); }
+                foreach (var f in new[] { RotK.Engine.Cards.FruitType.Temperance, RotK.Engine.Cards.FruitType.Love, RotK.Engine.Cards.FruitType.Joy })
+                {
+                    var id = st.FruitDeck.FirstOrDefault(x => _game.Session.Game.Fruit(x).Fruit == f);
+                    if (id != null) { st.Players[p].Fruit.Add(id); st.FruitDeck.Remove(id); }
+                }
             }
+            _game.Hud.Refresh();
+            Time.timeScale = 3f;
+            yield return Play(quick ? 6 : 24, 2.5f);
+            if (quick) { Application.Quit(); yield break; }
+
+            // Read a card from the hand, then pause.
+            bool over() => _game == null || _game.Session.Game.State.Phase == Phase.GameOver;
+            if (!over() && !_game!.Hud.ModalOpen && _game.Hud.OpenFirstHandCard())
+            {
+                yield return new WaitForSecondsRealtime(0.6f);
+                yield return Shot("handcard");
+                _game.Hud.CloseModal();
+            }
+            if (!over())
+            {
+                ShowPause(_game!);
+                yield return new WaitForSecondsRealtime(0.6f);
+                yield return Shot("pause");
+                // Save and return to the menu, then continue the saved game.
+                CloseScreen();
+                ShowTitle();
+                yield return new WaitForSecondsRealtime(1.5f);
+                yield return Shot("title-continue");
+                ContinueGame();
+                yield return new WaitForSecondsRealtime(2f);
+                yield return Shot("continued");
+            }
+            yield return Play(16, 2.5f);
+
             // Fast-forward to the end screen.
             Time.timeScale = 25f;
             for (int i = 0; i < 240 && _game != null && _game.Session.Game.State.Phase != Phase.GameOver; i++)
@@ -329,13 +395,14 @@ Stars, plus 100 for each crown, plus 5 for each Scripture or Fruit card held, pl
         {
             game.SetPaused(true);
             var root = NewScreen("Pause", new Color(0, 0, 0, 0.6f));
-            var box = Card(root, new Vector2(640, 700));
+            var box = Card(root, new Vector2(640, 780));
             var col = UiKit.Column(box, 14, new RectOffset(50, 50, 40, 40));
             col.childAlignment = TextAnchor.UpperCenter;
             UiKit.Label("Title", box, "Paused", 46, UiKit.Gold, TextAnchor.MiddleCenter, FontStyle.Bold).Size(height: 80);
             UiKit.Button("Resume", box, "Resume", () => { CloseScreen(); game.SetPaused(false); }, 30).Size(height: 80);
             VolumeRow(box, "Music", () => Sfx.MusicVolume, v => Sfx.MusicVolume = v);
             VolumeRow(box, "Sounds", () => Sfx.EffectsVolume, v => Sfx.EffectsVolume = v);
+            VolumeRow(box, "Reading", () => Sfx.VoiceVolume, v => Sfx.VoiceVolume = v);
             var how = UiKit.Button("HowTo", box, "How to play", () => ShowHowTo(() => ShowPause(game)), 26, UiKit.NavyLight);
             how.GetComponentInChildren<Text>().color = UiKit.Parchment;
             how.Size(height: 70);
@@ -349,10 +416,11 @@ Stars, plus 100 for each crown, plus 5 for each Scripture or Fruit card held, pl
             var row = UiKit.Rect(name, parent);
             row.gameObject.AddComponent<LayoutElement>().preferredHeight = 64;
             UiKit.Row(row, 12).childAlignment = TextAnchor.MiddleCenter;
-            var label = UiKit.Label("Label", row, $"{name}: {Mathf.RoundToInt(get() * 100)}%", 26, UiKit.Parchment, TextAnchor.MiddleLeft);
+            string Text() => get() <= 0.001f ? $"{name}: off" : $"{name}: {Mathf.RoundToInt(get() * 100)}%";
+            var label = UiKit.Label("Label", row, Text(), 26, UiKit.Parchment, TextAnchor.MiddleLeft);
             label.Size(width: 280);
-            UiKit.Button("Less", row, "−", () => { set(get() - 0.1f); label.text = $"{name}: {Mathf.RoundToInt(get() * 100)}%"; }, 30).Size(width: 80);
-            UiKit.Button("More", row, "+", () => { set(get() + 0.1f); label.text = $"{name}: {Mathf.RoundToInt(get() * 100)}%"; Sfx.Play(Sfx.Click); }, 30).Size(width: 80);
+            UiKit.Button("Less", row, "−", () => { set(get() - 0.1f); label.text = Text(); }, 30).Size(width: 80);
+            UiKit.Button("More", row, "+", () => { set(get() + 0.1f); label.text = Text(); Sfx.Play(Sfx.Click); }, 30).Size(width: 80);
         }
 
         // ---------- end ----------

@@ -41,6 +41,10 @@ This writes `dist/windows/RotK.exe`. `RotKBuild.BuildAndroid` (with `-buildTarge
 
 To check a build without the editor, run it with `-rotk-shots <folder>`. It saves screenshots of the menus and of a pass-and-play game between autopiloted players, then quits.
 
+## Scripture read-aloud
+
+`tools/tts/generate_scripture.ps1` writes one clip per Scripture card to `game/Assets/_Project/Resources/Audio/Scripture/` (`S001.wav` …) with the offline Windows voice "Microsoft Richard". Re-run it after editing `data/cards/scripture.json`. A recorded narrator can replace any clip by saving a file with the same name.
+
 ## 3D models
 
 `art/blender/pieces.blend` holds the pawn and the die. They're exported as FBX to `game/Assets/_Project/Resources/Models/`.

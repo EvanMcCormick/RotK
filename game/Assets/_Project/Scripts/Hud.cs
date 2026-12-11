@@ -25,6 +25,8 @@ namespace RotK.Game
         public bool ModalOpen => _modal != null;
         public int HandOwner = -1;
         public Action? OnRoll, OnMenu, OnFollow, OnOverview;
+        /// <summary>Raised with the popup's name ("Card", "Decision", "Pass") when one opens. Used by the screenshot test.</summary>
+        public static Action<string>? ModalOpened;
 
         public static Hud Create(GameSession s)
         {
@@ -79,7 +81,8 @@ namespace RotK.Game
 
             // Hand, bottom centre.
             var handBg = UiKit.Panel("HandBg", root, new Color(0.07f, 0.09f, 0.16f, 0.75f));
-            handBg.rectTransform.Place(new Vector2(0.5f, 0), new Vector2(0.5f, 0), new Vector2(-560, 12), new Vector2(380, 196));
+            // Stretches between the camera buttons (left) and the die and roll button (right), whatever the aspect.
+            handBg.rectTransform.Place(new Vector2(0, 0), new Vector2(1, 0), new Vector2(424, 12), new Vector2(-440, 196));
             _handTitle = UiKit.Label("HandTitle", handBg.transform, "", 22, UiKit.Gold, TextAnchor.UpperLeft, FontStyle.Bold);
             _handTitle.rectTransform.Place(Vector2.zero, Vector2.one, new Vector2(14, 0), new Vector2(-14, -6));
             _hand = UiKit.Rect("Cards", handBg.transform).Place(Vector2.zero, Vector2.one, new Vector2(12, 10), new Vector2(-12, -40));
@@ -166,7 +169,7 @@ namespace RotK.Game
 
             var name = UiKit.Label("Name", row.transform, _s.Seats[i].Name + (_s.IsBot(i) ? "  <size=18>(computer)</size>" : ""), 26, UiKit.Parchment, TextAnchor.UpperLeft, FontStyle.Bold);
             name.rectTransform.Place(new Vector2(0, 1), new Vector2(1, 1), new Vector2(24, -44), new Vector2(-110, -8));
-            var stars = UiKit.Label("Stars", row.transform, $"{p.Stars}\n<size=16>stars</size>", 30, UiKit.Gold, TextAnchor.UpperRight, FontStyle.Bold);
+            var stars = UiKit.Label("Stars", row.transform, $"{p.Stars} <size=16>stars</size>", 30, UiKit.Gold, TextAnchor.UpperRight, FontStyle.Bold);
             stars.rectTransform.Place(Vector2.zero, Vector2.one, new Vector2(24, 0), new Vector2(-14, -8));
 
             string crowns = p.Crowns.Count == 0 ? "No crowns yet" : string.Join(", ", p.Crowns.Select(c => c switch
@@ -207,7 +210,9 @@ namespace RotK.Game
             cards.AddRange(p.Fruit.Select(id => ("Fruit", id)));
             cards.AddRange(p.Scripture.Select(id => ("Scripture", id)));
             _handTitle.text = cards.Count == 0 ? $"{Who(HandOwner)}'s hand is empty" : $"{Who(HandOwner)}'s hand  <size=18><color=#C0BBAA>(tap a card to read it)</color></size>";
-            const float w = 160, h = 112, room = 916;
+            Canvas.ForceUpdateCanvases();
+            const float w = 160, h = 112;
+            float room = Mathf.Max(320f, _hand.rect.width);
             float step = cards.Count <= 1 ? w : Mathf.Min(w + 6, (room - w) / (cards.Count - 1));
             for (int i = 0; i < cards.Count; i++)
             {
@@ -318,7 +323,17 @@ namespace RotK.Game
             var panel = UiKit.Panel("Box", shade.transform, UiKit.Navy).Outline(UiKit.Gold, 3);
             box = panel.rectTransform.At(new Vector2(0.5f, 0.5f), Vector2.zero, size);
             _modal = shade.gameObject;
+            ModalOpened?.Invoke(name);
             return shade.gameObject;
+        }
+
+        /// <summary>Opens the first card in the hand strip, if any (used by the screenshot test).</summary>
+        public bool OpenFirstHandCard()
+        {
+            var b = _hand.GetComponentInChildren<Button>();
+            if (b == null) return false;
+            b.onClick.Invoke();
+            return true;
         }
 
         /// <summary>Presses the first button of the open popup (used by the test autopilot).</summary>
@@ -366,6 +381,7 @@ namespace RotK.Game
             {
                 if (closed) return;
                 closed = true;
+                if (deck == "Scripture") Sfx.StopVoice();
                 if (_modal == go) CloseModal();
                 onClose?.Invoke();
             }
@@ -422,6 +438,7 @@ namespace RotK.Game
             var shade = UiKit.Panel("Pass", _popups.transform, new Color(0.04f, 0.05f, 0.09f, 0.97f));
             shade.rectTransform.Fill();
             _modal = shade.gameObject;
+            ModalOpened?.Invoke("Pass");
             var t = UiKit.Label("Text", shade.transform, $"Pass the device to\n<size=72>{Who(seat)}</size>", 40, UiKit.Parchment, TextAnchor.MiddleCenter, FontStyle.Bold);
             t.rectTransform.Place(new Vector2(0, 0.45f), new Vector2(1, 0.9f), Vector2.zero, Vector2.zero);
             var b = UiKit.Button("Ready", shade.transform, $"I'm {_s.Seats[seat].Name} — show my turn", () => { CloseModal(); onReady(); }, 30);

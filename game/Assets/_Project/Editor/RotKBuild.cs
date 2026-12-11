@@ -9,7 +9,22 @@ using UnityEngine.Rendering;
 /// <summary>Import settings for the board photo and card scans.</summary>
 public sealed class RotKTextureImport : AssetPostprocessor
 {
-    public override uint GetVersion() => 2; // bump to re-import the textures below
+    public override uint GetVersion() => 3; // bump to re-import the assets below
+
+    void OnPreprocessAudio()
+    {
+        if (!assetPath.Replace('\\', '/').Contains("/Resources/Audio/Scripture/")) return;
+        // Speech: mono Vorbis, decompressed as it plays. About 20 minutes of reading in a few MB.
+        var ai = (AudioImporter)assetImporter;
+        ai.forceToMono = true;
+        ai.loadInBackground = true;
+        var s = ai.defaultSampleSettings;
+        s.loadType = AudioClipLoadType.CompressedInMemory;
+        s.compressionFormat = AudioCompressionFormat.Vorbis;
+        s.quality = 0.4f;
+        s.preloadAudioData = false;
+        ai.defaultSampleSettings = s;
+    }
 
     void OnPreprocessTexture()
     {

@@ -42,7 +42,7 @@ CONTROLS
 - "Follow" keeps the camera on whoever is moving; "Whole board" shows
   everything.
 - Tap a card in your hand (bottom of the screen) to read it.
-- Menu (top right, or Esc): music and sound volume, how to play, and
+- Menu (top right, or Esc): music, sound and reading volume, how to play, and
   "Save and return to menu".
 
 
@@ -56,8 +56,9 @@ Sidetracks; enter Heaven with an exact roll. The first player into
 Heaven starts a 5- or 10-minute clock for everyone else. The Rapture
 card ends the game at once. Highest score wins.
 
-When a Scripture card is drawn, please read it aloud together, as the
-original rules ask.
+When a Scripture card is drawn, the game reads it aloud (a computer
+voice for now), as the original rules ask everyone to hear it. You can
+turn the reading down or off in the Menu ("Reading").
 
 
 RULES THAT ARE OUR BEST GUESSES
@@ -98,8 +99,8 @@ match how the family really played.
 WHAT IS NOT IN THIS VERSION YET
 -------------------------------
 - Online play (playing together from different houses).
-- The redrawn premium board, new card art and recorded Scripture
-  reading. This version deliberately shows David's own board and
+- The redrawn premium board, new card art and a recorded narrator for
+  the Scripture reading. This version deliberately shows David's own board and
   handwriting.
 - iPhone/iPad.
 
