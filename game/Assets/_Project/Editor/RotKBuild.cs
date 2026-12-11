@@ -59,16 +59,7 @@ public static class RotKBuild
     [MenuItem("RotK/Rebuild Main Scene")]
     public static void BuildScene()
     {
-        EnsureMaterial("Lit", "Universal Render Pipeline/Lit");
-        EnsureMaterial("Unlit", "Universal Render Pipeline/Unlit");
-        PlayerSettings.companyName = "Fountain Family Games";
-        PlayerSettings.productName = "Rewards of the Kingdom";
-        PlayerSettings.fullScreenMode = FullScreenMode.FullScreenWindow;
-        PlayerSettings.defaultScreenWidth = 1600;
-        PlayerSettings.defaultScreenHeight = 900;
-        PlayerSettings.resizableWindow = true;
-        PlayerSettings.runInBackground = true;
-
+        ApplyProjectSettings();
         var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
         var cam = new GameObject("Main Camera", typeof(Camera), typeof(AudioListener)) { tag = "MainCamera" };
         cam.transform.position = new Vector3(0, 8, -6);
@@ -87,9 +78,23 @@ public static class RotKBuild
         new GameObject("App").AddComponent<RotK.Game.App>();
         Directory.CreateDirectory(Path.GetDirectoryName(ScenePath)!);
         EditorSceneManager.SaveScene(scene, ScenePath);
-        EditorBuildSettings.scenes = new[] { new EditorBuildSettingsScene(ScenePath, true) };
         AssetDatabase.SaveAssets();
         Debug.Log("[RotKBuild] Scene saved: " + ScenePath);
+    }
+
+    // Materials, player settings and the scene list the code relies on. Safe to run before every build.
+    static void ApplyProjectSettings()
+    {
+        EnsureMaterial("Lit", "Universal Render Pipeline/Lit");
+        EnsureMaterial("Unlit", "Universal Render Pipeline/Unlit");
+        PlayerSettings.companyName = "Fountain Family Games";
+        PlayerSettings.productName = "Rewards of the Kingdom";
+        PlayerSettings.fullScreenMode = FullScreenMode.FullScreenWindow;
+        PlayerSettings.defaultScreenWidth = 1600;
+        PlayerSettings.defaultScreenHeight = 900;
+        PlayerSettings.resizableWindow = true;
+        PlayerSettings.runInBackground = true;
+        EditorBuildSettings.scenes = new[] { new EditorBuildSettingsScene(ScenePath, true) };
     }
 
     static void EnsureMaterial(string name, string shader)
@@ -119,7 +124,19 @@ public static class RotKBuild
 
     static void Build(BuildTarget target, string output)
     {
-        BuildScene();
+        // The render pipeline asset and other per-platform settings come from the active platform,
+        // so building for another platform than the active one gives a player with the wrong settings.
+        if (EditorUserBuildSettings.activeBuildTarget != target)
+        {
+            if (!Application.isBatchMode)
+            {
+                Debug.LogError($"[RotKBuild] Switch the platform to {target} first (File > Build Profiles), then build again.");
+                return;
+            }
+            EditorUserBuildSettings.SwitchActiveBuildTarget(BuildPipeline.GetBuildTargetGroup(target), target);
+        }
+        // Rebuilding the scene gives every object new IDs, so only do it when the scene is missing.
+        if (File.Exists(ScenePath)) ApplyProjectSettings(); else BuildScene();
         var report = BuildPipeline.BuildPlayer(new BuildPlayerOptions
         {
             scenes = new[] { ScenePath },

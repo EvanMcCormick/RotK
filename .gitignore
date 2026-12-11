@@ -5,6 +5,7 @@
 /game/[Bb]uild/
 /game/[Bb]uilds/
 /game/[Ll]ogs/
+/game/.utmp/
 /game/[Uu]ser[Ss]ettings/
 /game/*.csproj
 /game/*.sln
