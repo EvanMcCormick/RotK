@@ -11,6 +11,8 @@ namespace RotK.Game
         public const float Width = 6f;
         public float Height { get; private set; } = 7f;
         public readonly List<TokenView> Tokens = new List<TokenView>();
+        /// <summary>The three draw piles, keyed by deck name (Activity, Scripture, Fruit).</summary>
+        public readonly Dictionary<string, DeckView> Decks = new Dictionary<string, DeckView>();
 
         public static Material NewLit(Color color, float smoothness = 0.3f)
         {
@@ -65,6 +67,22 @@ namespace RotK.Game
             var face = NewLit(Color.white, 0.18f);
             if (tex != null) face.SetTexture("_BaseMap", tex);
             top.GetComponent<Renderer>().sharedMaterial = face;
+
+            // The decks sit on the card boxes printed along the bottom edge of the original board.
+            Decks["Scripture"] = DeckView.Create(transform, "Scripture", ImagePos(0.115f, 0.928f), "scripture/scripture_073.jpg");
+            Decks["Activity"] = DeckView.Create(transform, "Activity", ImagePos(0.505f, 0.928f), "activity/activity_097.jpg");
+            Decks["Fruit"] = DeckView.Create(transform, "Fruit", ImagePos(0.885f, 0.925f), "fruit/fruit_055.jpg");
+        }
+
+        /// <summary>A point on the board face from board-image coordinates (0..1, y down).</summary>
+        public Vector3 ImagePos(float x, float y) => transform.TransformPoint(new Vector3((x - 0.5f) * Width, 0.002f, (0.5f - y) * Height));
+
+        public void SyncDecks(GameSession s)
+        {
+            var st = s.Game.State;
+            Decks["Activity"].SetCount(st.ActivityDeck.Count);
+            Decks["Scripture"].SetCount(st.ScriptureDeck.Count);
+            Decks["Fruit"].SetCount(st.FruitDeck.Count);
         }
 
         static Texture2D WoodTexture()

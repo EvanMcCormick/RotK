@@ -51,6 +51,7 @@ namespace RotK.Game
             c._cam = cam;
             c.TimerRemaining = timerRemaining;
             board.CreateTokens(s);
+            board.SyncDecks(s);
             c._hud = Hud.Create(s);
             c._hud.transform.SetParent(go.transform);
             c._hud.OnRoll = c.Roll;
@@ -235,6 +236,7 @@ namespace RotK.Game
                 while (_paused) yield return null;
             }
             _board.SyncTokens(Session);
+            _board.SyncDecks(Session);
             _hud.Refresh();
             _busy = false;
         }
@@ -393,6 +395,15 @@ namespace RotK.Game
             }
             // Scripture is read aloud to everyone (original rules); a computer player's card stays up until the reading ends.
             float reading = c.Deck == "Scripture" ? Sfx.Speak(c.CardId) : 0f;
+            // The top card lifts off its deck and flips towards the viewer before the popup opens.
+            if (_board.Decks.TryGetValue(c.Deck, out var deck))
+            {
+                var img = GameData.ImageOf(Session.Game, c.Deck, c.CardId);
+                _board.SyncDecks(Session);
+                deck.gameObject.SetActive(true);
+                yield return deck.Draw(img == null ? null : GameData.CardArt(img));
+                _board.SyncDecks(Session);
+            }
             float auto = Autopilot ? (c.Deck == "Scripture" ? 4.5f : 2.8f)
                 : Session.IsBot(c.Player) ? (c.Deck == "Scripture" ? Mathf.Max(4.5f, reading + 1f) : 2.8f)
                 : -1f;
