@@ -69,11 +69,18 @@ namespace RotK.Game
         }
 
         public void SetPaused(bool paused) => _paused = paused;
+
+        // Plain summaries of the game, for tests and tools that don't reference the engine.
+        public bool IsOver => Session.Game.State.Phase == Phase.GameOver;
+        public string? EndReason => Session.Game.State.EndReason;
+        public int TurnNumber => Session.Game.State.TurnNumber;
+        public string StarsSummary => string.Join(" ", Session.Game.State.Players.Select(p => p.Stars));
         public Hud Hud => _hud;
 
         public void End()
         {
             _board.ClearTokens();
+            foreach (var deck in _board.Decks.Values) deck.CancelDraw();
             Destroy(gameObject);
         }
 

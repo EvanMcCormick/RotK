@@ -14,6 +14,7 @@ namespace RotK.Game
 
         Transform _stack = null!, _top = null!;
         Texture2D? _back;
+        GameObject? _flying;
 
         public static DeckView Create(Transform parent, string name, Vector3 position, string backImage)
         {
@@ -49,7 +50,9 @@ namespace RotK.Game
         {
             var cam = Camera.main;
             if (cam == null) yield break;
+            CancelDraw();
             var card = new GameObject("DrawnCard").transform;
+            _flying = card.gameObject;
             card.position = _top.position;
             card.rotation = transform.rotation;
             Face("Back", card, _back, lit: false, faceUp: true);
@@ -69,7 +72,14 @@ namespace RotK.Game
                 card.rotation = Quaternion.Slerp(startRot, endRot, Mathf.SmoothStep(0, 1, Mathf.InverseLerp(0.15f, 1f, t)));
                 yield return null;
             }
-            Destroy(card.gameObject);
+            CancelDraw();
+        }
+
+        /// <summary>Removes a card still in flight, for example when the game ends during a draw.</summary>
+        public void CancelDraw()
+        {
+            if (_flying != null) Destroy(_flying);
+            _flying = null;
         }
 
         /// <summary>A card-sized quad facing up (+Y) or down (-Y) of its parent, writing upright when seen from the south edge.</summary>

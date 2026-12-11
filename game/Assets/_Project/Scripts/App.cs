@@ -25,6 +25,8 @@ namespace RotK.Game
         BoardView _board = null!;
         CameraRig _cam = null!;
         GameController? _game;
+        /// <summary>The game in progress, if any (used by the editor playtest).</summary>
+        public GameController? CurrentGame => _game;
         GameObject? _screen;
         List<SeatSetup> _seats = DefaultSeats();
 
@@ -201,7 +203,7 @@ namespace RotK.Game
             _cam.Attract = true;
             var root = NewScreen("Title", new Color(0, 0, 0, 0.35f));
             var box = UiKit.Panel("Box", root, new Color(0.05f, 0.06f, 0.11f, 0.9f)).Outline(UiKit.Gold, 3).rectTransform;
-            box.At(new Vector2(0, 0.5f), new Vector2(90, 0), new Vector2(760, 820));
+            box.At(new Vector2(0, 0.5f), new Vector2(90, 0), new Vector2(760, 900));
             var col = UiKit.Column(box, 16, new RectOffset(48, 48, 50, 40));
             col.childAlignment = TextAnchor.UpperCenter;
 
@@ -213,6 +215,9 @@ namespace RotK.Game
             UiKit.Button("New", box, "New game", ShowSetup, 32).Size(height: 84);
             UiKit.Button("HowTo", box, "How to play", () => ShowHowTo(ShowTitle), 28, UiKit.NavyLight).GetComponentInChildren<Text>().color = UiKit.Parchment;
             box.GetChild(box.childCount - 1).GetComponent<Button>().Size(height: 70);
+            var credits = UiKit.Button("Credits", box, "Credits", () => ShowCredits(ShowTitle), 28, UiKit.NavyLight);
+            credits.GetComponentInChildren<Text>().color = UiKit.Parchment;
+            credits.Size(height: 70);
 #if !UNITY_IOS
             var quit = UiKit.Button("Quit", box, "Quit", Application.Quit, 28, UiKit.NavyLight);
             quit.GetComponentInChildren<Text>().color = UiKit.Parchment;
@@ -343,6 +348,40 @@ namespace RotK.Game
             var ok = UiKit.Button("Back", box, "Back", back, 30);
             ((RectTransform)ok.transform).At(new Vector2(0.5f, 0), new Vector2(0, 26), new Vector2(280, 74));
         }
+
+        public void ShowCredits(Action back)
+        {
+            var root = NewScreen("Credits", new Color(0, 0, 0, 0.6f));
+            var box = Card(root, new Vector2(1100, 900));
+            var title = UiKit.Label("Title", box, "Credits", 46, UiKit.Gold, TextAnchor.UpperCenter, FontStyle.Bold);
+            title.rectTransform.Place(new Vector2(0, 1), new Vector2(1, 1), new Vector2(0, -84), new Vector2(0, -20));
+            var body = UiKit.Label("Body", box, CreditsText, 26, UiKit.Parchment, TextAnchor.UpperCenter);
+            body.rectTransform.Place(Vector2.zero, Vector2.one, new Vector2(50, 120), new Vector2(-50, -100));
+            body.lineSpacing = 1.15f;
+            var ok = UiKit.Button("Back", box, "Back", back, 30);
+            ((RectTransform)ok.transform).At(new Vector2(0.5f, 0), new Vector2(0, 26), new Vector2(280, 74));
+        }
+
+        const string CreditsText =
+@"<b><color=#EEC254>Rewards of the Kingdom</color></b>
+Created by Rev. David A. Wagner
+Fountain Family Games, Windsor, Ontario
+
+<i>Dedicated to Rev. David A. Wagner, who made this game for his family.</i>
+
+This computer edition is made with the blessing of the Wagner family.
+It uses David's own hand-drawn board and handwritten cards.
+
+<b><color=#EEC254>Scripture</color></b>
+King James Version
+
+<b><color=#EEC254>Scripture reading</color></b>
+A computer voice (Microsoft Richard), until a narrator records it
+
+<b><color=#EEC254>Made with</color></b>
+Unity and Blender
+
+<size=20><color=#9AA3B8>Christmas 2026 prototype</color></size>";
 
         const string HowToText =
 @"<b><color=#EEC254>The aim</color></b>
