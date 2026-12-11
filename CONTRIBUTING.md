@@ -200,7 +200,7 @@ python -m pytest tools/board
   3. Switch back to Unity, which reloads it.
 - **Changing the board or cards:** edit the JSON in `data/`, then run `dotnet build engine/RotK.sln`. The tests check the board against the margin statistics printed on the original board.
 - **Rules:** every rule is numbered in `docs/rules/RULES.md`, and code and tests refer to those numbers. Rules marked **[I]** are temporary answers until the Wagner family confirms them (GitHub issue #2).
-- **Automatic checks:** GitHub Actions runs the engine tests on every push to `main`.
+- **Automatic checks:** GitHub Actions runs the engine tests on every pull request, and on pushes that change `engine/` or `data/`.
 - **Never commit:** `dist/` (built games), or `game/Library`, `game/Temp`, `game/Logs` and `game/UserSettings` (Unity caches). `.gitignore` already excludes them.
 
 ## Building the game
